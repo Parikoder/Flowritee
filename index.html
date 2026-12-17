@@ -1,0 +1,383 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shirdi Baba Academy — NEET & JEE, reimagined</title>
+<meta name="description" content="NEET and JEE coaching in Tiruchirappalli: foundation, integrated XI/XII and weekend programs with mentorship, tests and live doubt clearing.">
+<style>
+/* hallmark: tokens-first, one idea per screen, no purple-blue gradient, content visible by default */
+:root{--ink:#0b0d12;--ink2:#11141c;--paper:#f5f2ea;--paper2:#fffdf7;--gold:#e8a33d;--gold2:#c97b1e;--teal:#0e7c7b;--red:#b3402e;--mut:#6b7280;--line:rgba(11,13,18,.12);--linew:rgba(255,255,255,.14);--font:-apple-system,BlinkMacSystemFont,"SF Pro Display","Helvetica Neue",Arial,sans-serif;--serif:Georgia,"Times New Roman",serif}
+*{box-sizing:border-box}html,body{overflow-x:clip}html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--font);color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.topbar{background:var(--ink);color:#cfd3dc;font-size:13px}
+.topbar .wrap{display:flex;justify-content:space-between;gap:16px;padding-top:8px;padding-bottom:8px;flex-wrap:wrap}
+nav{position:sticky;top:0;z-index:50;background:rgba(245,242,234,.82);backdrop-filter:blur(18px) saturate(1.4);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:28px;padding-top:14px;padding-bottom:14px}
+.logo{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:-.02em}
+.logo-mark{width:40px;height:40px;border-radius:12px;background:var(--ink);color:var(--gold);display:grid;place-items:center;font-family:var(--serif);font-size:22px}
+.logo small{display:block;font-weight:600;color:var(--mut);font-size:11px;letter-spacing:.08em}
+.navlinks{display:flex;gap:22px;margin-left:auto;font-size:14px;font-weight:600}
+.navlinks a{opacity:.75}.navlinks a:hover{opacity:1;color:var(--gold2)}
+.btn{display:inline-flex;align-items:center;gap:8px;border:0;border-radius:999px;padding:13px 24px;font-weight:700;background:var(--gold);color:var(--ink);transition:transform .18s ease,background .18s ease;will-change:transform}
+.btn:active{transform:scale(.97)}.btn:hover{background:#f2b355}
+.btn.ghost{background:transparent;color:inherit;border:1px solid currentColor}
+.btn.dark{background:var(--ink);color:var(--paper)}
+.hero{background:radial-gradient(900px 520px at 78% 18%,rgba(232,163,61,.28),transparent 60%),radial-gradient(700px 500px at 8% 90%,rgba(14,124,123,.25),transparent 60%),var(--ink);color:var(--paper);position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;padding:84px 24px 96px;min-height:92svh}
+.eyebrow{color:var(--gold);font-weight:700;font-size:14px}
+h1{font-size:clamp(44px,6.4vw,84px);line-height:.98;letter-spacing:-.035em;margin:14px 0 18px;font-weight:800}
+h1 .serif{font-family:var(--serif);font-weight:500;font-style:italic;color:var(--gold)}
+.lede{font-size:clamp(17px,2vw,21px);line-height:1.55;color:#c9cdd6;max-width:34em}
+.flip{display:inline-block;min-width:7.5em;color:var(--gold);font-weight:800}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+.hero-meta{display:flex;gap:26px;margin-top:38px;flex-wrap:wrap;color:#aeb4c0;font-size:14px}
+.hero-meta b{color:var(--paper);display:block;font-size:20px}
+#stage{position:relative;height:min(560px,70svh)}
+#gl{position:absolute;inset:0;width:100%;height:100%}
+.orbit-card{position:absolute;background:rgba(255,255,255,.08);border:1px solid var(--linew);backdrop-filter:blur(12px);border-radius:16px;padding:12px 16px;font-size:13px;color:#e8eaf0;box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.orbit-card b{display:block;font-size:15px;color:#fff}
+.oc1{top:6%;left:2%}.oc2{bottom:12%;right:0}.oc3{bottom:2%;left:8%}
+.marquee{background:var(--gold);color:var(--ink);overflow:hidden;padding:14px 0;font-weight:800;letter-spacing:.02em}
+.marquee-track{display:flex;gap:48px;width:max-content;animation:mq 26s linear infinite;white-space:nowrap}
+@keyframes mq{to{transform:translateX(-50%)}}
+section{padding:104px 0}
+.kicker{color:var(--gold2);font-weight:800;font-size:14px}
+h2{font-size:clamp(34px,4.6vw,58px);letter-spacing:-.03em;line-height:1.04;margin:10px 0 16px}
+.sub{color:var(--mut);font-size:18px;line-height:1.6;max-width:42em}
+.reveal{opacity:1;transform:none}
+.js .reveal{opacity:0;transform:translateY(34px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.js .reveal.in{opacity:1;transform:none}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:48px}
+.stat{background:var(--paper2);border:1px solid var(--line);border-radius:22px;padding:28px}
+.stat b{font-size:46px;letter-spacing:-.03em;display:block}
+.stat span{color:var(--mut);font-weight:600}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:48px}
+.card{position:relative;background:var(--paper2);border:1px solid var(--line);border-radius:24px;padding:30px;overflow:hidden;transition:transform .25s ease}
+.card:hover{transform:translateY(-4px)}
+.card::before{content:"";position:absolute;inset:0;background:radial-gradient(320px circle at var(--mx,50%) var(--my,50%),rgba(232,163,61,.22),transparent 65%);opacity:0;transition:opacity .3s}
+.card:hover::before{opacity:1}
+.card .ic{width:52px;height:52px;border-radius:16px;background:var(--ink);color:var(--gold);display:grid;place-items:center;margin-bottom:18px}
+.card h3{margin:0 0 10px;font-size:21px;letter-spacing:-.02em}
+.card p{color:var(--mut);line-height:1.6;margin:0}
+.dark{background:var(--ink);color:var(--paper)}
+.dark .sub{color:#aeb4c0}
+.bento{display:grid;grid-template-columns:repeat(6,1fr);gap:18px;margin-top:48px}
+.bento article{border:1px solid var(--linew);border-radius:26px;padding:32px;background:linear-gradient(160deg,rgba(255,255,255,.07),rgba(255,255,255,.02));position:relative;overflow:hidden}
+.bento .wide{grid-column:span 4}.bento .half{grid-column:span 3}.bento .third{grid-column:span 2}
+.bento h3{font-size:26px;margin:0 0 10px;letter-spacing:-.02em}
+.bento p{color:#b9bfca;line-height:1.6;margin:0}
+.tag{display:inline-block;border:1px solid var(--linew);border-radius:999px;padding:5px 12px;font-size:12px;font-weight:700;color:var(--gold);margin-bottom:16px}
+.beam::after{content:"";position:absolute;inset:0;border-radius:inherit;padding:1px;background:conic-gradient(from var(--a,0deg),transparent 0 78%,var(--gold) 88%,transparent 96%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;animation:beam 5s linear infinite;pointer-events:none}
+@property --a{syntax:'<angle>';initial-value:0deg;inherits:false}
+@keyframes beam{to{--a:360deg}}
+.why{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:48px}
+.num{font-family:var(--serif);font-size:15px;color:var(--gold2);font-weight:700}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.visual{border-radius:30px;min-height:440px;position:relative;overflow:hidden;background:radial-gradient(420px 300px at 70% 20%,rgba(232,163,61,.5),transparent 60%),linear-gradient(160deg,#173a3a,#0b0d12 70%);color:#fff;padding:34px;display:flex;flex-direction:column;justify-content:flex-end}
+.visual .big{font-size:64px;font-weight:800;letter-spacing:-.04em;line-height:1}
+.visual p{color:#cfd3dc;line-height:1.6;max-width:26em}
+.ring{position:absolute;border:1px solid rgba(255,255,255,.25);border-radius:50%}
+.hscroll{display:flex;gap:18px;overflow-x:auto;padding:48px 24px 10px;scroll-snap-type:x mandatory}
+.hscroll article{scroll-snap-align:start;flex:0 0 min(420px,84vw);border-radius:26px;padding:30px;min-height:320px;color:#fff;display:flex;flex-direction:column;justify-content:flex-end}
+.hscroll h3{font-size:26px;margin:0 0 8px}.hscroll p{color:rgba(255,255,255,.82);line-height:1.55;margin:0}
+.g1{background:linear-gradient(160deg,#0e7c7b,#083f3e)}.g2{background:linear-gradient(160deg,#b3402e,#5e1f14)}.g3{background:linear-gradient(160deg,#c97b1e,#6e420c)}.g4{background:linear-gradient(160deg,#2b3a67,#11141c)}.g5{background:linear-gradient(160deg,#4a6741,#1e2d1a)}
+.faq{max-width:860px;margin:48px auto 0}
+.faq details{border-bottom:1px solid var(--line);padding:6px 0}
+.faq summary{cursor:pointer;font-weight:700;font-size:19px;padding:18px 4px;list-style:none;display:flex;justify-content:space-between;gap:20px}
+.faq summary::after{content:"+";color:var(--gold2);font-size:24px;line-height:1}
+.faq details[open] summary::after{content:"–"}
+.faq p{color:var(--mut);line-height:1.65;padding:0 4px 20px;margin:0;max-width:46em}
+form{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:36px}
+form .full{grid-column:1/-1}
+label{font-weight:700;font-size:14px;display:block}
+input,select,textarea{width:100%;margin-top:8px;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--paper2);font:inherit}
+fieldset{border:1px solid var(--line);border-radius:22px;padding:24px;margin:0}
+legend{font-weight:800;padding:0 10px}
+.note{color:var(--mut);font-size:14px;line-height:1.6}
+.cta{background:radial-gradient(700px 380px at 50% 0%,rgba(232,163,61,.35),transparent 65%),var(--ink);color:var(--paper);text-align:center}
+.cta h2{font-size:clamp(38px,5.4vw,68px)}
+footer{background:var(--ink);color:#aeb4c0;padding:72px 0 36px;border-top:1px solid var(--linew)}
+.fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px}
+footer h4{color:#fff;margin:0 0 16px}
+footer a{display:block;padding:5px 0}footer a:hover{color:var(--gold)}
+.chat{position:fixed;right:20px;bottom:20px;z-index:60}
+.chat button{border:0;border-radius:999px;background:var(--ink);color:#fff;padding:14px 20px;font-weight:700;box-shadow:0 16px 36px rgba(0,0,0,.3)}
+.chatbox{display:none;width:min(340px,88vw);background:var(--paper2);border:1px solid var(--line);border-radius:22px;padding:22px;margin-bottom:12px;box-shadow:0 24px 60px rgba(0,0,0,.25);color:var(--ink)}
+.chat.open .chatbox{display:block}
+.modal{display:none;position:fixed;inset:0;z-index:80;background:rgba(11,13,18,.6);backdrop-filter:blur(8px);place-items:center;padding:20px}
+.modal.open{display:grid}
+.modal .box{background:var(--paper2);border-radius:26px;padding:36px;width:min(420px,100%)}
+@media(max-width:960px){.hero .wrap,.split{grid-template-columns:1fr}.grid4,.why{grid-template-columns:1fr 1fr}.stats{grid-template-columns:1fr 1fr}.bento .wide,.bento .half,.bento .third{grid-column:span 6}.fgrid{grid-template-columns:1fr 1fr}.navlinks{display:none}#stage{height:420px}}
+@media(max-width:560px){.grid4,.why,form{grid-template-columns:1fr}section{padding:72px 0}}
+</style></head><body>
+<div class="topbar"><div class="wrap"><span>Open Monday to Sunday, 9 am to 9 pm</span><span><a href="mailto:shirdibabaacad@gmail.com">shirdibabaacad@gmail.com</a> · <a href="tel:+919487790466">+91 94877 90466</a></span></div></div>
+<nav><div class="wrap">
+<a class="logo" href="#top"><span class="logo-mark">S</span><span>Shirdi Baba Academy<small>NEET · JEE · FOUNDATION</small></span></a>
+<div class="navlinks"><a href="#services">Services</a><a href="#courses">Courses</a><a href="#events">Events</a><a href="#about">About Us</a><a href="#faq">FAQ</a><a href="#gallery">Gallery</a><a href="#news">News</a><a href="#contact">Contact Us</a></div>
+<button class="btn ghost" id="loginBtn" style="margin-left:auto">Login</button>
+<a class="btn magnetic" href="#admission">Online Admission</a>
+</div></nav>
+
+<header class="hero" id="top"><div class="wrap">
+<div>
+<p class="eyebrow">Tiruchirappalli · Since 2014</p>
+<h1>The rank you want.<br><span class="serif">The mentor</span> you need.</h1>
+<p class="lede">Serious preparation for <span class="flip" id="flip">NEET</span> — live classes, live doubt clearing, and a study plan built around one student: you.</p>
+<div class="hero-cta"><a class="btn magnetic" href="#courses">View Services</a><a class="btn ghost magnetic" href="#about">Learn More</a></div>
+<div class="hero-meta"><span><b>20+ years</b>faculty experience</span><span><b>9 am – 9 pm</b>every single day</span><span><b>Live + recorded</b>learn from anywhere</span></div>
+</div>
+<div id="stage" aria-hidden="true"><canvas id="gl"></canvas>
+<div class="orbit-card oc1"><b>Live doubt clearing</b>Ask. Understand. Move on.</div>
+<div class="orbit-card oc2"><b>Mock tests</b>Real exam conditions, real feedback.</div>
+<div class="orbit-card oc3"><b>One-on-one mentorship</b>A plan that adapts to you.</div>
+</div></div></header>
+
+<div class="marquee" aria-hidden="true"><div class="marquee-track" id="mq"></div></div>
+
+<section id="about"><div class="wrap">
+<p class="kicker reveal">Welcome</p>
+<h2 class="reveal">We help you achieve<br>the future you dream of.</h2>
+<div class="split" style="margin-top:36px">
+<div class="reveal"><p class="sub">Shirdi Baba Academy has prepared students for NEET and JEE in Tiruchirappalli since 2014 — not with shortcuts, but with strong concepts, personal mentorship, and relentless practice under real exam conditions.</p>
+<p class="sub">A stocked library, interactive doubt-clearing, regular assessments, and scholarships for deserving students. Quality preparation, made accessible.</p>
+<p><a class="btn dark magnetic" href="#admission">Request for Admission</a></p></div>
+<div class="visual reveal"><span class="ring" style="width:340px;height:340px;top:-90px;right:-70px"></span><span class="ring" style="width:220px;height:220px;top:-30px;right:-10px"></span>
+<p class="big">2014</p><p>Empowering students in Tiruchirappalli for over a decade — academically, socially, and emotionally.</p></div>
+</div>
+<div class="stats">
+<div class="stat reveal"><b data-count="20" data-suffix="+">20+</b><span>Years of faculty experience</span></div>
+<div class="stat reveal"><b data-count="7">7</b><span>Days a week, 9 am to 9 pm</span></div>
+<div class="stat reveal"><b data-count="6">6</b><span>Class levels, VI to XII</span></div>
+<div class="stat reveal"><b data-count="7">7</b><span>Exam tracks covered</span></div>
+</div>
+<div class="split" style="margin-top:72px">
+<article class="card reveal"><p class="num">Our Mission</p><h3>Every student can thrive.</h3><p>A nurturing, inclusive environment where critical thinking, creativity, and ethical values grow alongside marks — preparing students to contribute positively to society.</p></article>
+<article class="card reveal"><p class="num">Our Commitment</p><h3>Always improving.</h3><p>Continuous innovation in teaching, so our students leave with the skills, knowledge, and values to succeed in a world that never stops changing.</p></article>
+</div></div></section>
+
+<section id="services" style="padding-top:20px"><div class="wrap">
+<p class="kicker reveal">Services</p><h2 class="reveal">Everything preparation<br>actually needs.</h2>
+<div class="grid4">
+<article class="card reveal"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M10 9l5 2-5 2z" fill="currentColor"/></svg></div><h3>Online Classes</h3><p>Live interactive sessions and recorded lectures, with study material available around the clock. Learn from home, without missing a beat.</p></article>
+<article class="card reveal"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 5-6 8-6s6.5 2 8 6"/></svg></div><h3>Expert Faculty</h3><p>Experienced educators and subject specialists who know your name, your weak chapters, and exactly how to fix them.</p></article>
+<article class="card reveal"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 5a2 2 0 012-2h13v16H6a2 2 0 00-2 2z"/><path d="M4 19a2 2 0 012-2h13"/></svg></div><h3>Study Materials</h3><p>Textbooks, reference books, practice papers, and digital resources — curated in depth and updated with the latest exam patterns.</p></article>
+<article class="card reveal"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M15 9l-2 5-4 1 2-5z"/></svg></div><h3>Career Guidance</h3><p>From college selection to applications, our counselling team helps you choose the future that fits — and reach it.</p></article>
+</div></div></section>
+
+<section class="dark" id="courses"><div class="wrap">
+<p class="kicker reveal">Coaching Services</p><h2 class="reveal">Pick your path.<br>We will pave it.</h2>
+<p class="sub reveal">Foundation to repeaters, boards to Advanced — every track, one standard: mastery.</p>
+<div class="bento">
+<article class="wide beam reveal"><span class="tag">Classes VI – X</span><h3>Foundation Courses</h3><p>Build the concepts early, while they are still easy. Mathematics, science, and study habits that make XI and XII feel like a continuation, not a shock.</p></article>
+<article class="third reveal"><span class="tag">NEET</span><h3>Physics · Chemistry · Biology</h3><p>Complete coverage, concept by concept, question by question.</p></article>
+<article class="third reveal"><span class="tag">JEE Main + Advanced</span><h3>Mathematics, mastered</h3><p>Deep problem-solving preparation for the toughest paper in the country.</p></article>
+<article class="third reveal"><span class="tag">Repeaters</span><h3>One more year. Done right.</h3><p>Diagnosis first, then a plan that fixes exactly what cost you the rank.</p></article>
+<article class="half reveal"><span class="tag">CBSE / State Board</span><h3>Integrated XI / XII School Program</h3><p>School and coaching in one timetable. Board marks and entrance ranks, prepared together instead of against each other.</p></article>
+<article class="half reveal"><span class="tag">Weekends</span><h3>Weekend Programs</h3><p>CBSE and State Board tuition plus NEET/JEE coaching, designed for students who cannot give up their weekdays.</p></article>
+<article class="third reveal"><span class="tag">Board</span><h3>Board Excellence</h3><p>Answer-writing, revision cycles, and marks that open doors.</p></article>
+<article class="third reveal"><span class="tag">KCET</span><h3>KCET Track</h3><p>Targeted preparation for Karnataka's entrance, on the same strong foundation.</p></article>
+<article class="third reveal"><span class="tag">Live</span><h3>Doubt Clearing, Live</h3><p>Stuck at 8 pm before a test? Bring the doubt. Leave with the concept.</p></article>
+</div></div></section>
+
+<section id="why"><div class="wrap">
+<p class="kicker reveal">Why Choose Us</p><h2 class="reveal">Empowering futures.<br>Excelling today.</h2>
+<p class="sub reveal">Personalised mentorship, expert faculty, and a proven approach to NEET, JEE Main, and JEE Advanced.</p>
+<div class="why">
+<article class="card reveal"><p class="num">01</p><h3>Flexible Online Classes</h3><p>Live sessions when you can attend, recordings when you cannot. Learning never waits for a bus.</p></article>
+<article class="card reveal"><p class="num">02</p><h3>Comprehensive Study Materials</h3><p>Extensive, current resources for every topic — nothing left to chance or to a last-minute PDF hunt.</p></article>
+<article class="card reveal"><p class="num">03</p><h3>Mentorship Programs</h3><p>One-on-one guidance and a study plan tailored to your pace, your school, and your target rank.</p></article>
+<article class="card reveal"><p class="num">04</p><h3>Regular Tests &amp; Assessments</h3><p>Frequent tests, mock exams in real conditions, and performance analysis that tells you what to fix next.</p></article>
+<article class="card reveal"><p class="num">05</p><h3>Experienced Faculty Team</h3><p>Highly qualified, dedicated educators with over 20 years of NEET and JEE preparation behind them.</p></article>
+<article class="card reveal"><p class="num">06</p><h3>Career Counseling</h3><p>Honest guidance on colleges, courses, and applications — from people who have watched thousands choose.</p></article>
+</div></div></section>
+
+<section id="gallery" style="padding-left:0;padding-right:0"><div class="wrap">
+<p class="kicker reveal">Gallery</p><h2 class="reveal">Life at the academy.</h2>
+<p class="sub reveal">Group discussions, questionnaire sessions, and the quiet hours in between. Scroll sideways.</p></div>
+<div class="hscroll" id="hscroll">
+<article class="g1"><span class="tag">NEET</span><h3>NEET groups</h3><p>Students in group discussion — teaching each other is the fastest way to learn.</p></article>
+<article class="g2"><span class="tag">JEE Main</span><h3>JEE questionnaire session</h3><p>Students engaged in a questionnaire session with Karthikeyan A.</p></article>
+<article class="g3"><span class="tag">Library</span><h3>The quiet engine</h3><p>Reference books, practice papers, and room to think.</p></article>
+<article class="g4"><span class="tag">Mentorship</span><h3>One student. One plan.</h3><p>Progress reviewed, weak areas named, next steps agreed.</p></article>
+<article class="g5"><span class="tag">Mocks</span><h3>Exam hall, rehearsed</h3><p>Timed papers until the real day feels familiar.</p></article>
+</div></section>
+
+<section class="dark" id="events"><div class="wrap">
+<div class="split">
+<div class="reveal"><p class="kicker">Events</p><h2>More than marks.</h2><p class="sub">Workshops, career days, cultural festivals, and leadership summits — experiences that build confidence and community alongside ranks.</p><p class="note" style="color:#8b93a3">No upcoming events are listed right now. Check back soon, or ask us what is next.</p></div>
+<div class="reveal" id="news"><p class="kicker">News</p><h2>Stay in the loop.</h2><p class="sub">Announcements, achievements, and stories from the academy community will appear here.</p><p class="note" style="color:#8b93a3">No news posts yet — the next result season will fix that.</p></div>
+</div></div></section>
+
+<section id="faq"><div class="wrap">
+<p class="kicker reveal" style="text-align:center">FAQ</p>
+<h2 class="reveal" style="text-align:center">Questions, answered.</h2>
+<div class="faq">
+<details class="reveal"><summary>What subjects do you specialise in for NEET and JEE?</summary><p>For NEET: Physics, Chemistry, and Biology, covered concept by concept. For JEE: deep Mathematics preparation built for competitive problem-solving, alongside the science foundation your track requires.</p></details>
+<details class="reveal"><summary>How do you personalise learning?</summary><p>Through mentorship and customised study plans. Your progress is monitored closely, weak areas are identified early, and your plan adapts to your learning style and target.</p></details>
+<details class="reveal"><summary>Do you provide online classes?</summary><p>Yes — live interactive sessions with our faculty, plus recorded lectures you can revisit anytime, from anywhere with an internet connection.</p></details>
+<details class="reveal"><summary>How is progress assessed?</summary><p>Regular tests and quizzes, full mock exams under real conditions, and detailed performance evaluations with feedback you can act on.</p></details>
+<details class="reveal"><summary>How do scholarships and financial aid work?</summary><p>Contact our admissions team by phone or email for current scholarship options and eligibility. We believe cost should not decide who gets to dream.</p></details>
+</div></div></section>
+
+<section id="admission" style="background:var(--paper2);border-block:1px solid var(--line)"><div class="wrap">
+<p class="kicker reveal">Online Admission</p><h2 class="reveal">Apply in minutes.</h2>
+<p class="sub reveal">A streamlined, transparent admission process. Fill this in and our team will take it from there. Already applied? <a href="#contact" style="color:var(--gold2);font-weight:700">Check admission status</a> with our office.</p>
+<form id="admissionForm">
+<fieldset class="full"><legend>Academic Details</legend><div style="display:grid;grid-template-columns:1fr 1fr;gap:16px">
+<label>School Name *<input required name="school"></label>
+<label>Class *<select required name="class"><option value="">Select</option><option>VI</option><option>VII</option><option>VIII</option><option>IX</option><option>X</option><option>XI</option><option>XII</option><option>XII-JA</option></select></label>
+<label>Section<select name="section"><option>Select grade first</option><option>A</option><option>B</option><option>C</option></select></label>
+<label>Admission Date *<input type="date" required name="date"></label>
+<label>Category *<select required name="category"><option value="">Select</option><option>NEET</option><option>JEE MAIN</option><option>JEE ADVANCED</option><option>FOUNDATION</option><option>REPEATERS</option><option>BOARD</option><option>KCET</option></select></label>
+</div></fieldset>
+<fieldset class="full"><legend>Student Details</legend><div style="display:grid;grid-template-columns:1fr 1fr;gap:16px">
+<label>First Name *<input required name="fname"></label><label>Last Name *<input required name="lname"></label>
+<label>Gender *<select required><option value="">Select</option><option>Male</option><option>Female</option></select></label>
+<label>Birthday<input type="date"></label>
+<label>Blood Group<select><option>Select</option><option>A+</option><option>A-</option><option>B+</option><option>B-</option><option>O+</option><option>O-</option><option>AB+</option><option>AB-</option></select></label>
+<label>Student Mobile No *<input type="tel" required></label>
+<label>Student Email *<input type="email" required></label>
+<label>Mother Tongue<input></label><label>Religion<input></label><label>Caste<input></label>
+<label>Present Address<input></label><label>Permanent Address<input></label>
+<label>City<input></label><label>State<input></label>
+<label>Student Photo<input type="file" accept="image/*"></label>
+</div></fieldset>
+<fieldset class="full"><legend>Previous School Details</legend><div style="display:grid;grid-template-columns:1fr 1fr;gap:16px">
+<label>School Name<input></label><label>Qualification<input></label><label class="full">Remarks<textarea rows="2"></textarea></label>
+</div></fieldset>
+<fieldset class="full"><legend>Guardian Details</legend><div style="display:grid;grid-template-columns:1fr 1fr;gap:16px">
+<label>Guardian Name *<input required></label><label>Relation *<input required></label>
+<label>Father Name<input></label><label>Mother Name<input></label>
+<label>Occupation<input></label><label>Income<input></label><label>Education<input></label>
+<label>Guardian Email *<input type="email" required></label>
+<label>Guardian Mobile No *<input type="tel" required></label>
+<label>Guardian Address<input></label><label>Guardian City<input></label><label>Guardian State<input></label>
+<label>Guardian Photo<input type="file" accept="image/*"></label>
+</div></fieldset>
+<fieldset class="full"><legend>Upload Documents</legend><label>Documents<input type="file" multiple></label></fieldset>
+<div class="full"><button class="btn magnetic" type="submit">Submit Admission</button>
+<p class="note" id="admissionMsg" role="status"></p></div>
+</form></div></section>
+
+<section class="cta"><div class="wrap">
+<p class="kicker reveal">Request for Admission</p>
+<h2 class="reveal">Your future will not<br>wait. Neither should you.</h2>
+<p class="sub reveal" style="margin:0 auto 30px">Join a community that treats your ambition seriously — every day, 9 am to 9 pm.</p>
+<a class="btn magnetic reveal" href="#admission">Request Now</a>
+</div></section>
+
+<section id="contact"><div class="wrap">
+<p class="kicker reveal">Contact Us</p><h2 class="reveal">We would like<br>to hear from you.</h2>
+<div class="split" style="margin-top:36px;align-items:start">
+<form id="contactForm" style="margin-top:0">
+<label class="full">Name *<input required></label>
+<label>Email *<input type="email" required></label>
+<label>Phone *<input type="tel" required></label>
+<label class="full">Subject *<input required></label>
+<label class="full">Message *<textarea rows="4" required></textarea></label>
+<div class="full"><button class="btn dark magnetic" type="submit">Send Message</button><p class="note" id="contactMsg" role="status"></p></div>
+</form>
+<div class="reveal">
+<article class="card" style="margin-bottom:16px"><h3>Corporate Office</h3><p>23, EB Colony, Khajamalai,<br>Tiruchirappalli – 620023</p><p style="margin-top:10px"><a href="tel:+919487790466" style="font-weight:700">+91 94877 90466</a><br><a href="mailto:shirdibabaacad@gmail.com" style="font-weight:700">shirdibabaacad@gmail.com</a></p></article>
+<article class="card" style="margin-bottom:16px"><h3>Live Working Office</h3><p>Trichy · Open Monday to Sunday, 9 am to 9 pm</p></article>
+<article class="card"><h3>Also at</h3><p>Neyveli</p><p style="margin-top:10px"><a class="btn ghost" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Khajamalai+Tiruchirappalli+620023">Open in Maps</a></p></article>
+</div></div></div></section>
+
+<footer><div class="wrap">
+<div class="fgrid">
+<div><a class="logo" href="#top" style="color:#fff"><span class="logo-mark">S</span><span>Shirdi Baba Academy<small>NEET · JEE · FOUNDATION</small></span></a>
+<p style="line-height:1.65;max-width:30em">A premier institution training and inspiring the next generation — since 2014.</p>
+<p><a href="https://facebook.com" style="display:inline">Facebook</a> · <a href="https://instagram.com" style="display:inline">Instagram</a> · <a href="https://youtube.com" style="display:inline">YouTube</a> · <a href="https://linkedin.com" style="display:inline">LinkedIn</a> · <a href="https://twitter.com" style="display:inline">Twitter</a> · <a href="https://pinterest.com" style="display:inline">Pinterest</a></p></div>
+<div><h4>Quick Links</h4><a href="#top">Home</a><a href="#services">Services</a><a href="#events">Events</a><a href="#about">About Us</a><a href="#faq">FAQ</a></div>
+<div><h4>Admissions</h4><a href="#admission">Online Admission</a><a href="#gallery">Gallery</a><a href="#news">News</a><a href="#contact">Contact Us</a><a href="#courses">Courses</a></div>
+<div><h4>Reach Us</h4><p>23, EB Colony, Khajamalai,<br>Tiruchirappalli – 620023</p><a href="tel:+919487790466">+91 94877 90466</a><a href="mailto:shirdibabaacad@gmail.com">shirdibabaacad@gmail.com</a><p>Mon–Sun · 9 am – 9 pm</p></div>
+</div>
+<p style="border-top:1px solid var(--linew);padding-top:22px;margin-top:44px;font-size:13px">Copyright © 2026 Shirdi Baba Academy. All rights reserved. · Concept rebuild crafted with pride.</p>
+</div></footer>
+
+<div class="chat" id="chat"><div class="chatbox"><b>Start a Conversation</b><p class="note">Questions about courses, fees, or scholarships? Call <a href="tel:+919487790466" style="font-weight:700">+91 94877 90466</a> or write to <a href="mailto:shirdibabaacad@gmail.com" style="font-weight:700">shirdibabaacad@gmail.com</a> — we reply during working hours, 9 am to 9 pm.</p></div>
+<button id="chatBtn" aria-expanded="false">Chat with us</button></div>
+
+<div class="modal" id="loginModal" role="dialog" aria-modal="true" aria-label="Login"><div class="box">
+<h3 style="margin-top:0;font-size:26px">Student Login</h3>
+<form id="loginForm" style="grid-template-columns:1fr;margin-top:10px">
+<label>Email<input type="email" required></label>
+<label>Password<input type="password" required></label>
+<button class="btn" type="submit">Login</button>
+<p class="note" id="loginMsg" role="status"></p>
+<button class="btn ghost" type="button" id="loginClose">Close</button>
+</form></div></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+document.documentElement.classList.add('js');
+/* marquee */
+const words=['NEET','JEE MAIN','JEE ADVANCED','FOUNDATION VI–X','INTEGRATED XI/XII','WEEKEND PROGRAMS','REPEATERS','BOARD','KCET','LIVE DOUBT CLEARING'];
+document.getElementById('mq').innerHTML=(words.concat(words)).map(w=>'<span>'+w+' ✦</span>').join('');
+/* flip words */
+const flips=['NEET','JEE Main','JEE Advanced','Foundation','KCET'];let fi=0;
+setInterval(()=>{fi=(fi+1)%flips.length;const el=document.getElementById('flip');el.style.opacity=0;setTimeout(()=>{el.textContent=flips[fi];el.style.opacity=1},220)},2400);
+document.getElementById('flip').style.transition='opacity .22s ease';
+/* reveal on scroll (content visible by default; JS enhances) */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+setTimeout(()=>document.querySelectorAll('.reveal:not(.in)').forEach(el=>{const r=el.getBoundingClientRect();if(r.top<innerHeight)el.classList.add('in')}),1200);
+/* counters: final value already in markup; animate as decoration */
+const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;cio.unobserve(e.target);
+const end=+e.target.dataset.count,suf=e.target.dataset.suffix||'',t0=performance.now();
+const tick=t=>{const p=Math.min(1,(t-t0)/1300);e.target.textContent=Math.round(end*(1-Math.pow(1-p,3)))+suf;if(p<1)requestAnimationFrame(tick)};
+requestAnimationFrame(tick)}),{threshold:.4});
+document.querySelectorAll('[data-count]').forEach(el=>cio.observe(el));
+/* spotlight cards + magnetic buttons */
+document.querySelectorAll('.card').forEach(c=>c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect();c.style.setProperty('--mx',((e.clientX-r.left)/r.width*100)+'%');c.style.setProperty('--my',((e.clientY-r.top)/r.height*100)+'%')}));
+document.querySelectorAll('.magnetic').forEach(b=>{b.addEventListener('pointermove',e=>{const r=b.getBoundingClientRect();b.style.transform=`translate(${(e.clientX-r.left-r.width/2)*.14}px,${(e.clientY-r.top-r.height/2)*.22}px)`});b.addEventListener('pointerleave',()=>b.style.transform='')});
+/* horizontal gallery: vertical wheel -> horizontal when hovering */
+const hs=document.getElementById('hscroll');
+hs.addEventListener('wheel',e=>{if(Math.abs(e.deltaY)>Math.abs(e.deltaX)){const max=hs.scrollWidth-hs.clientWidth;if((e.deltaY>0&&hs.scrollLeft<max)||(e.deltaY<0&&hs.scrollLeft>0)){e.preventDefault();hs.scrollLeft+=e.deltaY}}},{passive:false});
+/* chat + login + forms (demo handling, no data leaves the page) */
+const chat=document.getElementById('chat');
+document.getElementById('chatBtn').onclick=e=>{chat.classList.toggle('open');e.target.setAttribute('aria-expanded',chat.classList.contains('open'))};
+const modal=document.getElementById('loginModal');
+document.getElementById('loginBtn').onclick=()=>modal.classList.add('open');
+document.getElementById('loginClose').onclick=()=>modal.classList.remove('open');
+modal.addEventListener('click',e=>{if(e.target===modal)modal.classList.remove('open')});
+const demo=(id,msg)=>document.getElementById(id).addEventListener('submit',e=>{e.preventDefault();document.getElementById(msg).textContent='Thank you — this concept demo does not send data. Please call +91 94877 90466 or email shirdibabaacad@gmail.com and the academy team will help you directly.'});
+demo('admissionForm','admissionMsg');demo('contactForm','contactMsg');demo('loginForm','loginMsg');
+/* 3D atom/book sculpture with 2D fallback */
+(function(){
+const canvas=document.getElementById('gl'),stage=document.getElementById('stage');
+let mx=0,my=0;addEventListener('pointermove',e=>{mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5});
+if(!window.THREE){const x=canvas.getContext('2d');const draw=t=>{canvas.width=stage.clientWidth;canvas.height=stage.clientHeight;x.clearRect(0,0,canvas.width,canvas.height);const cx=canvas.width/2,cy=canvas.height/2;x.strokeStyle='rgba(232,163,61,.8)';for(let i=0;i<3;i++){x.beginPath();x.ellipse(cx,cy,150,58,i*Math.PI/3+t/1400,0,7);x.stroke()}x.fillStyle='#e8a33d';x.beginPath();x.arc(cx,cy,34,0,7);x.fill();requestAnimationFrame(draw)};requestAnimationFrame(draw);return}
+const renderer=new THREE.WebGLRenderer({canvas,alpha:true,antialias:true});
+renderer.setPixelRatio(Math.min(devicePixelRatio,2));
+const scene=new THREE.Scene(),cam=new THREE.PerspectiveCamera(42,1,.1,100);cam.position.z=9;
+scene.add(new THREE.AmbientLight(0xffffff,.55));
+const key=new THREE.PointLight(0xe8a33d,1.6,40);key.position.set(5,4,6);scene.add(key);
+const rim=new THREE.PointLight(0x2dd4bf,1.1,40);rim.position.set(-6,-3,4);scene.add(rim);
+const group=new THREE.Group();scene.add(group);
+const core=new THREE.Mesh(new THREE.IcosahedronGeometry(1.05,1),new THREE.MeshStandardMaterial({color:0xe8a33d,roughness:.28,metalness:.55,flatShading:true}));
+group.add(core);
+const shell=new THREE.Mesh(new THREE.IcosahedronGeometry(1.45,1),new THREE.MeshStandardMaterial({color:0xffffff,wireframe:true,transparent:true,opacity:.22}));
+group.add(shell);
+const orbitCols=[0xe8a33d,0x2dd4bf,0xf5f2ea];
+for(let i=0;i<3;i++){
+ const ring=new THREE.Mesh(new THREE.TorusGeometry(2.35,.022,10,140),new THREE.MeshBasicMaterial({color:orbitCols[i],transparent:true,opacity:.75}));
+ ring.rotation.set(i*Math.PI/3,i*Math.PI/4,0);group.add(ring);
+ const e=new THREE.Mesh(new THREE.SphereGeometry(.17,24,24),new THREE.MeshStandardMaterial({color:orbitCols[i],roughness:.25,metalness:.4,emissive:orbitCols[i],emissiveIntensity:.35}));
+ e.userData={ring,off:i*2.1};group.add(e);ring.userData.electron=e;
+}
+const pts=[];for(let i=0;i<420;i++){const r=3.4+Math.random()*2.6,th=Math.random()*6.28,ph=Math.acos(2*Math.random()-1);pts.push(r*Math.sin(ph)*Math.cos(th),r*Math.sin(ph)*Math.sin(th),r*Math.cos(ph))}
+const pg=new THREE.BufferGeometry();pg.setAttribute('position',new THREE.Float32BufferAttribute(pts,3));
+group.add(new THREE.Points(pg,new THREE.PointsMaterial({color:0xcfd3dc,size:.035,transparent:true,opacity:.8})));
+function resize(){const w=stage.clientWidth,h=stage.clientHeight;renderer.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix()}
+addEventListener('resize',resize);resize();
+const clock=new THREE.Clock();
+(function anim(){requestAnimationFrame(anim);const t=clock.getElapsedTime();
+ group.rotation.y+=.0035+mx*.01;group.rotation.x+=(my*.5-group.rotation.x)*.04;
+ core.rotation.y=t*.25;core.rotation.x=t*.12;shell.rotation.y=-t*.15;
+ group.children.forEach(o=>{if(o.userData&&o.userData.ring){const a=t*1.15+o.userData.off;o.position.set(Math.cos(a)*2.35,Math.sin(a)*2.35,0).applyEuler(o.userData.ring.rotation)}});
+ group.position.y=Math.sin(t*.9)*.14;
+ renderer.render(scene,cam)})();
+})();
+</script></body></html>
