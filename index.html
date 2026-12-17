@@ -1,572 +1,726 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-type="service">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Shirdi Baba Academy: NEET and JEE coaching in Tiruchirappalli</title>
-<meta name="description" content="NEET and JEE coaching in Tiruchirappalli since 2014. Foundation classes VI to X, integrated XI and XII, weekend programs, live online classes and doubt clearing.">
+<meta name="page-type" content="service">
+<meta name="site-kind" content="other">
+<title>Shirdi Baba Academy: NEET &amp; JEE coaching in Tiruchirappalli</title>
+<meta name="description" content="NEET and JEE coaching in Tiruchirappalli since 2014. Foundation VI to X, integrated XI and XII, weekend programs, live online classes and doubt clearing, every day 9 to 9.">
 <script>document.documentElement.classList.add('js')</script>
 <style>
-/* Hallmark · genre: modern-minimal · tone: austere · material: words and facts, no imagery by request · signature: one line-drawn atom, hairline index rows */
-/* Critique: restraint is the argument. Type, whitespace and hairlines carry the page; nothing decorates. */
-/* Hallmark · waive 29 · frosted nav over scrolling academy content · translucency is the Apple chrome the brief asked for, content stays legible under it */
+/* Hallmark · genre: editorial · tone: warm, exact · material: printed notebook, paper, ink, diagrams
+   signature: figure plates with registration marks, mono marginalia, one glass atom
+   waive 29 · frosted nav · Apple chrome over paper, content legible beneath */
 :root{
-  --ink:#1d1d1f; --grey:#6e6e73; --faint:#86868b;
-  --paper:#ffffff; --mist:#f5f5f7; --black:#0a0a0c; --coal:#161617;
-  --line:#d2d2d7; --line-dark:#424245;
-  --accent:#0066cc; --accent-dark:#2997ff;
-  --nav-bg:rgba(251,251,253,.82); --nav-bg-dark:rgba(22,22,23,.82);
-  --focus:#0066cc; --shadow:rgba(0,0,0,.28); --backdrop:rgba(0,0,0,.44);
-  --sans:-apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",Helvetica,Arial,sans-serif;
+  --paper:#f4f1ea; --sheet:#fbf9f4; --mist:#ece7db; --line:#d8d2c2; --line-soft:#e3ddcd;
+  --ink:#171512; --soft:#55504a; --faint:#8a8478;
+  --accent:#2140c8; --accent-ink:#1a33a3; --ochre:#b97e14;
+  --night:#141310; --night-line:#37342c; --night-soft:#b6b0a2;
+  --night-accent:#9db1ff; --focus-ring:var(--focus-ring); --shadow:var(--shadow);
+  --nav-bg:rgba(244,241,234,.86); --backdrop:rgba(23,21,18,.48);
   --serif:"New York",Georgia,"Times New Roman",serif;
-  --display:"SF Pro Display",-apple-system,BlinkMacSystemFont,"Helvetica Neue",Helvetica,Arial,sans-serif;
-  --wrap:1024px; --pad:22px;
-  --ease:cubic-bezier(.28,.11,.32,1);
+  --sans:-apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",Helvetica,Arial,sans-serif;
+  --mono:ui-monospace,"SF Mono",SFMono-Regular,Menlo,Consolas,monospace;
+  --wrap:1180px; --pad:24px;
+  --spring:cubic-bezier(.22,1.18,.36,1); --ease:cubic-bezier(.28,.11,.32,1);
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{overflow-x:clip}
 html{scroll-behavior:smooth}
-body{font-family:var(--sans);color:var(--ink);background:var(--paper);font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
-::selection{background:var(--accent);color:var(--paper)}
+body{font-family:var(--sans);color:var(--ink);background:var(--paper);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:60;opacity:.5;mix-blend-mode:multiply;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .05 0'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)'/%3E%3C/svg%3E")}
+::selection{background:var(--accent);color:var(--sheet)}
 a{color:var(--accent);text-decoration:none}
-a:hover{text-decoration:underline}
-:focus-visible{outline:2px solid var(--focus);outline-offset:3px;border-radius:2px}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:2px}
 .wrap{max-width:var(--wrap);margin:0 auto;padding-left:var(--pad);padding-right:var(--pad)}
-section{scroll-margin-top:64px}
-
-/* Nav */
-.nav{position:fixed;inset:0 0 auto 0;z-index:50;background:var(--nav-bg);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid transparent;transition:border-color .3s var(--ease)}
-.nav.scrolled{border-bottom-color:var(--line)}
-.nav-in{max-width:var(--wrap);margin:0 auto;padding:0 var(--pad);height:52px;display:flex;align-items:center;gap:32px}
-.wordmark{font-family:var(--display);font-weight:600;font-size:17px;letter-spacing:-.01em;color:var(--ink);white-space:nowrap}
-.wordmark:hover{text-decoration:none}
-.nav-links{display:flex;gap:32px;margin-left:auto;align-items:center}
-.nav-links a{color:var(--ink);font-size:13px;opacity:.86}
-.nav-links a:hover{opacity:1;text-decoration:none}
-.nav-apply{background:var(--accent);color:var(--paper);font-size:13px;padding:8px 16px;border-radius:980px}
-.nav-apply:hover{text-decoration:none;opacity:.92}
-.nav-apply:active{transform:scale(.97)}
-@media(max-width:760px){.nav-links a:not(.nav-apply):not(.nav-login){display:none}.nav-links{gap:16px}}
-
-/* Hero */
-.hero{padding:168px 0 0;text-align:center}
-.hero h1{text-wrap:balance;font-family:var(--display);font-size:clamp(44px,7.2vw,80px);line-height:1.04;font-weight:700;letter-spacing:-.022em;overflow-wrap:break-word;min-width:0}
-.hero .sub{font-size:clamp(19px,2.6vw,27px);line-height:1.3;color:var(--grey);font-weight:500;letter-spacing:-.01em;max-width:640px;margin:24px auto 0}
-.hero-actions{margin-top:32px;display:flex;gap:24px;justify-content:center;align-items:center;flex-wrap:wrap}
-.btn{display:inline-block;background:var(--accent);color:var(--paper);font-size:17px;padding:12px 24px;border-radius:980px;transition:opacity .2s var(--ease),transform .12s var(--ease)}
-.btn:hover{text-decoration:none;opacity:.9}
+.mono{font-size:13px;letter-spacing:.01em;color:var(--soft)}
+.eyebrow{font-size:13.5px;font-weight:600;letter-spacing:.01em;color:var(--soft);display:flex;align-items:center;gap:12px}
+.eyebrow::before{content:"";width:28px;height:1px;background:var(--ochre)}
+h1,h2{text-wrap:balance;font-family:var(--serif);font-weight:500;letter-spacing:-.015em;line-height:1.04}
+h2{font-size:clamp(2.3rem,4.6vw,3.7rem)}
+h1 .acc{font-style:italic;color:var(--accent-ink)}
+.lede{font-size:clamp(1.08rem,1.6vw,1.28rem);line-height:1.55;color:var(--soft);max-width:38em}
+section{padding:clamp(72px,10vw,128px) 0}
+.sec-head{display:grid;gap:16px;margin-bottom:clamp(40px,6vw,68px)}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--ink);color:var(--sheet);font-size:16px;font-weight:560;
+  padding:16px 24px;border-radius:999px;border:1px solid var(--ink);cursor:pointer;transition:transform .12s var(--ease),background .2s}
+.btn:hover{background:var(--accent-ink);border-color:var(--accent-ink)}
 .btn:active{transform:scale(.97)}
-.textlink{font-size:17px}
-.atom{display:block;margin:64px auto 0;width:min(420px,78vw);height:auto}
-.atom .orbit{fill:none;stroke:var(--line);stroke-width:1}
-.atom .orbit-a{stroke:var(--faint)}
-.atom .core{fill:var(--ink)}
-.atom .electron{fill:var(--accent)}
-.js .atom .spin{transform-origin:200px 200px;animation:orbit 46s linear infinite}
-.js .atom .spin-r{transform-origin:200px 200px;animation:orbit-r 64s linear infinite}
-@keyframes orbit{to{transform:rotate(360deg)}}
-@keyframes orbit-r{to{transform:rotate(-360deg)}}
-.facts{margin-top:72px;border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(4,1fr)}
-.fact{padding:24px 12px 32px;text-align:center}
-.fact+.fact{border-left:1px solid var(--line)}
-.fact b{display:block;font-family:var(--display);font-size:30px;font-weight:700;letter-spacing:-.02em}
-.fact span{font-size:13px;color:var(--grey)}
-@media(max-width:640px){.facts{grid-template-columns:1fr 1fr}.fact:nth-child(3){border-left:none}.fact{border-top:1px solid var(--line)}.fact:nth-child(-n+2){border-top:none}}
-
-/* Sections */
-.section{padding:120px 0}
-.section.mist{background:var(--mist)}
-.section.dark{background:var(--black);color:var(--paper)}
-.section.dark .lede{color:var(--faint)}
-.section.dark a{color:var(--accent-dark)}
-h2{text-wrap:balance;font-family:var(--display);font-size:clamp(34px,5vw,54px);line-height:1.08;font-weight:700;letter-spacing:-.02em;overflow-wrap:break-word;min-width:0;max-width:760px}
-.lede{font-size:20px;line-height:1.45;color:var(--grey);max-width:640px;margin-top:16px}
-.rows{margin-top:64px;border-top:1px solid var(--line)}
-.dark .rows{border-top-color:var(--line-dark)}
-.row{display:grid;grid-template-columns:64px 1fr 1.4fr;gap:56px;padding:32px 0;border-bottom:1px solid var(--line);align-items:baseline}
-.dark .row{border-bottom-color:var(--line-dark)}
-.row .num{font-size:14px;color:var(--faint);font-variant-numeric:tabular-nums}
-.row h3{font-family:var(--display);font-size:24px;font-weight:600;letter-spacing:-.015em;line-height:1.2}
-.row p{color:var(--grey);font-size:17px;max-width:520px}
-.dark .row p{color:var(--faint)}
-@media(max-width:700px){.row{grid-template-columns:1fr;gap:8px;padding:28px 0}.row .num{display:none}}
-
-/* About statement */
-.statement{font-family:var(--serif);font-weight:500;font-size:clamp(30px,4.6vw,50px);line-height:1.16;letter-spacing:-.01em;max-width:860px}
-.statement .dim{color:var(--faint)}
-.cols{display:grid;grid-template-columns:1fr 1fr;gap:56px;margin-top:80px}
-.cols h3{font-family:var(--display);font-size:22px;font-weight:600;letter-spacing:-.01em;margin-bottom:12px}
-.cols p{color:var(--faint);max-width:440px}
-@media(max-width:700px){.cols{grid-template-columns:1fr;gap:40px}}
-
-/* Courses sticky */
-.courses-grid{display:grid;grid-template-columns:1fr 1.5fr;gap:56px;align-items:start}
-.courses-head{position:sticky;top:110px}
-.courses-head p{color:var(--grey);margin-top:16px;max-width:340px;font-size:18px}
-details.track{border-top:1px solid var(--line)}
-details.track:last-child{border-bottom:1px solid var(--line)}
-details.track summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:baseline;gap:20px;padding:24px 0}
-details.track summary::-webkit-details-marker{display:none}
-details.track summary .t{font-family:var(--display);font-size:clamp(22px,3vw,30px);font-weight:600;letter-spacing:-.015em}
-details.track summary .meta{font-size:14px;color:var(--faint);white-space:nowrap}
-details.track summary .plus{font-size:22px;color:var(--accent);font-weight:300;transition:transform .35s var(--ease);flex:none}
-details.track[open ] summary .plus{transform:rotate(45deg)}
-details.track .body{padding:0 0 32px;max-width:560px;color:var(--grey)}
-details.track .body p+p{margin-top:12px}
-@media(max-width:820px){.courses-grid{grid-template-columns:1fr;gap:40px}.courses-head{position:static}}
-
-/* Index lists (gallery, events) */
-.index{margin-top:56px;border-top:1px solid var(--line)}
-.index li{list-style:none;display:flex;justify-content:space-between;gap:24px;padding:24px 0;border-bottom:1px solid var(--line);align-items:baseline}
-.index .what{font-size:19px;font-weight:500}
-.index .where{color:var(--faint);font-size:14px;white-space:nowrap}
-.note{color:var(--grey);margin-top:24px;max-width:600px}
-.split{display:grid;grid-template-columns:1fr 1fr;gap:56px}
-@media(max-width:820px){.split{grid-template-columns:1fr;gap:64px}}
-
-/* FAQ */
-.faq details{border-top:1px solid var(--line-dark)}
-.faq details:last-child{border-bottom:1px solid var(--line-dark)}
-.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;padding:24px 0;font-family:var(--display);font-size:21px;font-weight:600;letter-spacing:-.01em}
-.faq summary::-webkit-details-marker{display:none}
-.faq summary .plus{color:var(--accent-dark);font-weight:300;transition:transform .35s var(--ease);flex:none}
-.faq details[open ] summary .plus{transform:rotate(45deg)}
-.faq .body{padding:0 0 28px;color:var(--faint);max-width:640px}
-
-/* Forms */
-form{margin-top:56px}
-fieldset{border:none;border-top:1px solid var(--line);padding:40px 0 8px}
-legend{font-family:var(--display);font-size:24px;font-weight:600;letter-spacing:-.015em;padding-top:40px;float:left;width:100%}
-fieldset .grid{clear:both;display:grid;grid-template-columns:1fr 1fr;gap:24px 28px;padding-top:24px}
-.field{display:flex;flex-direction:column;gap:8px}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.ghost:hover{background:var(--mist)}
+.link-arrow{font-weight:560;display:inline-flex;gap:8px;align-items:center}
+.link-arrow .arr{transition:transform .25s var(--spring)}
+.link-arrow:hover .arr{transform:translateX(4px)}
+.u-draw{background-image:linear-gradient(currentColor,currentColor);background-size:0 1px;background-repeat:no-repeat;background-position:0 100%;transition:background-size .35s var(--ease)}
+.u-draw:hover{background-size:100% 1px}
+nav{position:fixed;inset:0 0 auto 0;z-index:50;background:var(--nav-bg);backdrop-filter:saturate(1.4) blur(16px);-webkit-backdrop-filter:saturate(1.4) blur(16px);border-bottom:1px solid var(--line-soft)}
+.nav-in{max-width:var(--wrap);margin:0 auto;padding:0 var(--pad);height:60px;display:flex;align-items:center;gap:28px}
+.brand{display:flex;align-items:center;gap:12px;color:var(--ink);font-weight:650;letter-spacing:-.01em;font-size:16px;white-space:nowrap}
+.nav-links{display:flex;gap:24px;margin-left:auto;font-size:14.5px;align-items:center}
+.nav-links a{color:var(--soft);padding:8px 0}
+.nav-links a:hover{color:var(--ink)}
+.nav-cta{background:var(--ink);color:var(--sheet)!important;padding:8px 16px!important;border-radius:999px;font-weight:560;transition:transform .12s var(--ease)}
+.nav-cta:active{transform:scale(.96)}
+@media(max-width:900px){.nav-links a:not(.nav-cta){display:none}}
+.hero{padding:calc(60px + clamp(48px,7vw,88px)) 0 clamp(56px,7vw,84px);position:relative;
+  background-image:linear-gradient(var(--line-soft) 1px,transparent 1px);background-size:100% 44px;background-position:0 60px}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(32px,5vw,72px);align-items:center}
+.hero h1{font-size:clamp(3.1rem,7.2vw,6.4rem);margin:24px 0}
+.hero .lede{margin-bottom:32px}
+.hero-ctas{display:flex;gap:16px;flex-wrap:wrap;align-items:center}
+.plate{position:relative;background:var(--sheet);border:1px solid var(--line);aspect-ratio:1/1.02;max-height:560px;width:100%}
+.plate canvas{position:absolute;inset:0;width:100%;height:100%;display:block;opacity:0;transition:opacity .8s var(--ease)}
+.plate canvas.on{opacity:1}
+.plate .fallback{position:absolute;inset:0;display:grid;place-items:center}
+.mark{position:absolute;width:18px;height:18px;border:0 solid var(--faint);z-index:2}
+.mark.tl{top:-8px;left:-8px;border-top-width:1px;border-left-width:1px}
+.mark.tr{top:-8px;right:-8px;border-top-width:1px;border-right-width:1px}
+.mark.bl{bottom:-8px;left:-8px;border-bottom-width:1px;border-left-width:1px}
+.mark.br{bottom:-8px;right:-8px;border-bottom-width:1px;border-right-width:1px}
+.plate-tag{position:absolute;left:16px;bottom:16px;z-index:2;color:var(--soft)}
+.plate-tag b{color:var(--ochre);font-weight:600}
+.plate-note{position:absolute;right:16px;top:16px;z-index:2;color:var(--faint);text-align:right}
+.fact-row{margin-top:clamp(48px,6vw,72px);border-top:1px solid var(--ink);display:grid;grid-template-columns:repeat(4,1fr)}
+.fact{padding:20px 20px 4px 0;border-right:1px solid var(--line)}
+.fact:last-child{border-right:0}
+.fact .num{font-variant-numeric:tabular-nums;font-family:var(--serif);font-size:clamp(1.9rem,3.4vw,2.9rem);line-height:1;letter-spacing:-.01em}
+.fact .lab{margin-top:8px;color:var(--soft)}
+@media(max-width:860px){.hero-grid{grid-template-columns:1fr}.plate{max-height:420px}.fact-row{grid-template-columns:1fr 1fr}.fact{border-bottom:1px solid var(--line);padding-bottom:16px}}
+.strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:16px 0;background:var(--sheet)}
+.strip-in{display:flex;flex-wrap:wrap;gap:8px 32px;align-items:baseline}
+.strip .mono{color:var(--faint)}
+.strip span.sub{font-family:var(--serif);font-style:italic;font-size:1.25rem}
+.svc{border-top:1px solid var(--line)}
+.svc-row{display:grid;grid-template-columns:64px 1fr 1fr 300px;gap:clamp(20px,3.5vw,48px);align-items:center;
+  padding:clamp(28px,4vw,44px) 0;border-bottom:1px solid var(--line);transition:background .25s}
+.svc-row:hover{background:var(--sheet)}
+.svc-num{font-family:var(--mono);color:var(--ochre);font-size:14px}
+.svc-row h3{font-family:var(--serif);font-weight:500;font-size:clamp(1.6rem,2.6vw,2.2rem);letter-spacing:-.01em;line-height:1.12}
+.svc-row p{color:var(--soft);max-width:34em}
+.diagram{width:100%;height:auto;display:block}
+@media(max-width:960px){.svc-row{grid-template-columns:44px 1fr}.svc-row p{grid-column:2}.svc-row .diagram{grid-column:2;max-width:320px}}
+.about{background:var(--sheet);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(36px,6vw,88px)}
+.about p{color:var(--soft);margin-top:16px;max-width:36em}
+.about p strong{color:var(--ink);font-weight:620}
+.mc div{border-top:1px solid var(--line);padding:24px 0}
+.mc h3{font-family:var(--serif);font-weight:500;font-size:1.55rem;margin-bottom:8px}
+.mc p{margin:0}
+.pathway{margin-top:clamp(44px,6vw,68px);border:1px solid var(--line);background:var(--paper);padding:clamp(20px,3.5vw,40px);position:relative}
+@media(max-width:860px){.about-grid{grid-template-columns:1fr}}
+.courses-grid{display:grid;grid-template-columns:380px 1fr;gap:clamp(36px,6vw,88px);align-items:start}
+.courses-side{position:sticky;top:104px}
+.courses-side p{color:var(--soft);margin-top:16px;max-width:30em}
+.track{border-top:1px solid var(--line)}
+.track:last-child{border-bottom:1px solid var(--line)}
+.track>button{all:unset;box-sizing:border-box;width:100%;display:grid;grid-template-columns:52px 1fr auto auto;gap:16px;align-items:baseline;padding:24px 4px;cursor:pointer}
+.track>button:active{transform:scale(.995)}
+.track .t-num{font-family:var(--mono);font-size:13px;color:var(--ochre)}
+.track h3{font-family:var(--serif);font-weight:500;font-size:clamp(1.45rem,2.4vw,2rem);letter-spacing:-.01em;transition:transform .3s var(--spring)}
+.track>button:hover h3{transform:translateX(8px)}
+.track .t-meta{font-size:13.5px;color:var(--faint)}
+.track .plus{font-family:var(--serif);font-size:1.5rem;line-height:1;color:var(--accent);transition:transform .35s var(--spring)}
+.track.open .plus{transform:rotate(45deg)}
+.track-body{display:grid;grid-template-rows:0fr;transition:grid-template-rows .45s var(--ease)}
+.track.open .track-body{grid-template-rows:1fr}
+.track-body>div{overflow:hidden}
+.track-body p{color:var(--soft);max-width:40em;padding:0 4px 28px 72px}
+.track-body .chips{padding:0 4px 28px 72px;display:flex;flex-wrap:wrap;gap:8px}
+.chip{font-size:13px;border:1px solid var(--line);padding:8px 12px;border-radius:999px;color:var(--soft);background:var(--sheet)}
+@media(max-width:900px){.courses-grid{grid-template-columns:1fr}.courses-side{position:static}.track-body p,.track-body .chips{padding-left:4px}.track .t-meta{display:none}}
+.why{background:var(--mist);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
+.why-cell{background:var(--paper);padding:clamp(24px,3.5vw,40px);transition:transform .25s var(--spring),background .25s}
+.why-cell:hover{transform:translateY(-3px);background:var(--sheet)}
+.why-cell .mono{color:var(--ochre)}
+.why-cell h3{font-family:var(--serif);font-weight:500;font-size:1.5rem;margin:16px 0 8px;letter-spacing:-.01em}
+.why-cell p{color:var(--soft);font-size:16px}
+.cycle{margin-top:clamp(40px,5vw,60px);display:grid;grid-template-columns:1fr 1.2fr;gap:clamp(28px,5vw,72px);align-items:center}
+.cycle p{color:var(--soft);max-width:34em;margin-top:16px}
+@media(max-width:900px){.why-grid{grid-template-columns:1fr 1fr}.cycle{grid-template-columns:1fr}}
+@media(max-width:560px){.why-grid{grid-template-columns:1fr}}
+.idx{border-top:1px solid var(--ink)}
+.idx-row{display:grid;grid-template-columns:180px 1fr auto;gap:24px;align-items:baseline;padding:24px 4px;border-bottom:1px solid var(--line)}
+.idx-row .mono{color:var(--faint)}
+.idx-row h3{font-family:var(--serif);font-weight:500;font-size:1.45rem}
+.idx-row p{color:var(--soft);font-size:16px;max-width:38em}
+.idx-row .tag{font-size:13px;color:var(--accent-ink);border:1px solid var(--line);border-radius:999px;padding:8px 12px;white-space:nowrap}
+@media(max-width:720px){.idx-row{grid-template-columns:1fr}.idx-row .tag{justify-self:start}}
+.faq{background:var(--night);color:var(--paper)}
+.faq .eyebrow{color:var(--night-soft)}
+.faq-list{border-top:1px solid var(--night-line)}
+.faq-item{border-bottom:1px solid var(--night-line)}
+.faq-item>button{all:unset;box-sizing:border-box;width:100%;display:grid;grid-template-columns:52px 1fr auto;gap:16px;align-items:baseline;padding:24px 4px;cursor:pointer}
+.faq-item .q-num{font-family:var(--mono);font-size:13px;color:var(--ochre)}
+.faq-item h3{font-family:var(--serif);font-weight:500;font-size:clamp(1.3rem,2.2vw,1.8rem);letter-spacing:-.01em}
+.faq-item .plus{font-family:var(--serif);font-size:1.5rem;color:var(--night-accent);transition:transform .35s var(--spring)}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-body{display:grid;grid-template-rows:0fr;transition:grid-template-rows .45s var(--ease)}
+.faq-item.open .faq-body{grid-template-rows:1fr}
+.faq-body>div{overflow:hidden}
+.faq-body p{color:var(--night-soft);max-width:42em;padding:0 4px 28px 72px}
+@media(max-width:720px){.faq-body p{padding-left:4px}}
+.adm-grid{display:grid;grid-template-columns:360px 1fr;gap:clamp(36px,6vw,88px);align-items:start}
+.adm-side{position:sticky;top:104px}
+.adm-side p{color:var(--soft);margin-top:16px;max-width:30em}
+.steps{margin-top:32px;border-top:1px solid var(--line)}
+.steps div{display:flex;gap:16px;padding:16px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.steps .mono{color:var(--ochre)}
+.steps span{color:var(--soft);font-size:16px}
+.fs{border:1px solid var(--line);background:var(--sheet);padding:clamp(24px,3.5vw,40px);margin-bottom:20px}
+.fs legend{font-size:13.5px;font-weight:600;color:var(--soft);padding:0 12px}
+.fs legend b{color:var(--ochre);font-weight:600}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:16px 24px}
+.field{display:grid;gap:8px}
 .field.full{grid-column:1/-1}
-label{font-size:14px;color:var(--grey)}
-input,select,textarea{font:inherit;font-size:16px;color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:12px 16px;width:100%;transition:border-color .2s var(--ease)}
-input:hover,select:hover,textarea:hover{border-color:var(--faint)}
-input:focus,select:focus,textarea:focus{outline:2px solid var(--focus);outline-offset:1px;border-color:transparent}
-textarea{resize:vertical;min-height:120px}
-.form-foot{margin-top:40px;display:flex;gap:24px;align-items:center;flex-wrap:wrap}
-.form-msg{color:var(--grey);font-size:15px;max-width:520px}
-button.btn{border:none;cursor:pointer;font-family:var(--sans)}
-button:disabled,input:disabled,select:disabled,textarea:disabled{opacity:.45;cursor:not-allowed}
-@media(max-width:640px){fieldset .grid{grid-template-columns:1fr}}
-
-/* Contact */
-.offices{margin-top:56px}
-.office{padding:28px 0;border-top:1px solid var(--line)}
-.office:last-child{border-bottom:1px solid var(--line)}
-.office h3{font-family:var(--display);font-size:20px;font-weight:600;margin-bottom:8px}
-.office p{color:var(--grey)}
-.office p+p{margin-top:2px}
-
-/* Footer */
-footer{background:var(--mist);color:var(--grey);font-size:13px;padding:44px 0 36px}
-.foot-links{display:flex;flex-wrap:wrap;gap:8px 24px;padding-bottom:24px;border-bottom:1px solid var(--line)}
-.foot-links a{color:var(--grey)}
-.foot-base{display:flex;flex-wrap:wrap;gap:8px 24px;padding-top:20px;justify-content:space-between}
-
-/* Login dialog */
-dialog{border:none;border-radius:18px;padding:40px;width:min(400px,92%);margin:auto;color:var(--ink);background:var(--paper);box-shadow:0 24px 72px var(--shadow)}
-dialog::backdrop{background:var(--backdrop);backdrop-filter:blur(6px)}
-dialog h2{font-size:28px}
-dialog p{color:var(--grey);margin-top:8px;font-size:15px}
-dialog form{margin-top:24px;display:flex;flex-direction:column;gap:16px}
-dialog .btn{text-align:center}
-.dialog-close{position:absolute;top:14px;right:16px;border:none;background:none;font-size:22px;color:var(--faint);cursor:pointer;padding:8px;line-height:1}
-
-/* Reveal: visible by default, JS enhances */
-.js .reveal{opacity:0;transform:translateY(26px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
-.js .reveal.in{opacity:1;transform:none}
-@media(max-width:640px){.section{padding:84px 0}.hero{padding-top:132px}}
-@media (prefers-reduced-motion: reduce){
-  html{scroll-behavior:auto}
-  .js .atom .spin,.js .atom .spin-r{animation:none}
-  .js .reveal{opacity:1;transform:none;transition:none}
-}
+label{font-size:14px;font-weight:560;color:var(--soft)}
+input,select,textarea{font:inherit;font-size:16px;color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:12px 16px;width:100%;transition:border-color .2s,box-shadow .2s}
+input:disabled,select:disabled,textarea:disabled,button:disabled{opacity:.55;cursor:not-allowed}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px var(--focus-ring)}
+textarea{resize:vertical;min-height:110px}
+.form-note{color:var(--faint);font-size:14.5px;margin-top:16px;max-width:44em}
+@media(max-width:900px){.adm-grid{grid-template-columns:1fr}.adm-side{position:static}.fields{grid-template-columns:1fr}}
+.contact{background:var(--sheet);border-top:1px solid var(--line)}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(36px,6vw,88px)}
+.office{border-top:1px solid var(--ink);padding:24px 0}
+.office h3{font-family:var(--serif);font-weight:500;font-size:1.6rem;margin-bottom:8px}
+.office p{color:var(--soft)}
+.office .mono{color:var(--ochre);display:block;margin-bottom:12px}
+.big-contact{font-family:var(--serif);font-size:clamp(1.7rem,3.4vw,2.6rem);letter-spacing:-.01em;line-height:1.25}
+.big-contact a{color:var(--ink)}
+.big-contact a:hover{color:var(--accent-ink)}
+@media(max-width:860px){.contact-grid{grid-template-columns:1fr}}
+footer{background:var(--night);color:var(--paper);padding:clamp(64px,9vw,112px) 0 40px}
+.foot-cta{font-family:var(--serif);font-size:clamp(2.6rem,6.5vw,5.4rem);line-height:1.05;letter-spacing:-.015em;max-width:12em}
+.foot-grid{margin-top:clamp(48px,7vw,80px);padding-top:36px;border-top:1px solid var(--night-line);display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:36px}
+.foot-grid .mono{color:var(--night-soft);display:block;margin-bottom:16px}
+.foot-grid a{display:block;color:var(--paper);padding:4px 0;font-size:15.5px}
+.foot-grid a:hover{color:var(--night-accent)}
+.foot-grid p{color:var(--night-soft);font-size:15.5px;max-width:26em}
+.foot-base{margin-top:52px;padding-top:24px;border-top:1px solid var(--night-line);display:flex;flex-wrap:wrap;gap:16px 32px;color:var(--night-soft);font-size:14px}
+@media(max-width:860px){.foot-grid{grid-template-columns:1fr 1fr}}
+dialog{border:1px solid var(--line);background:var(--sheet);color:var(--ink);padding:0;max-width:420px;width:calc(100% - 40px);margin:auto;box-shadow:0 30px 80px var(--shadow);position:relative}
+dialog::backdrop{background:var(--backdrop);backdrop-filter:blur(4px)}
+.dlg-in{padding:36px}
+.dlg-in h3{font-family:var(--serif);font-weight:500;font-size:1.9rem;margin:12px 0 8px}
+.dlg-in p{color:var(--soft);font-size:15.5px;margin-bottom:24px}
+.dlg-in form{display:grid;gap:16px}
+.dlg-close{position:absolute;top:12px;right:16px;background:none;border:0;cursor:pointer;font-size:22px;color:var(--soft);padding:8px;line-height:1}
+.dlg-close:active{transform:scale(.92)}
+.js .rv{opacity:0;transform:translateY(16px);transition:opacity .7s var(--ease),transform .7s var(--spring)}
+.js .rv.in{opacity:1;transform:none}
+.js .rv[data-d="1"]{transition-delay:.08s}.js .rv[data-d="2"]{transition-delay:.16s}.js .rv[data-d="3"]{transition-delay:.24s}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .rv{opacity:1;transform:none;transition:none}*{animation:none!important}}
 </style>
 </head>
 <body>
-
-<header class="nav" id="nav">
-  <div class="nav-in">
-    <a class="wordmark" href="#top">Shirdi Baba Academy</a>
-    <nav class="nav-links" aria-label="Primary">
-      <a href="#courses">Courses</a>
-      <a href="#why">Why us</a>
-      <a href="#gallery">Gallery</a>
-      <a href="#faq">FAQ</a>
-      <a href="#contact">Contact</a>
-      <a href="#" class="nav-login" id="login-open">Login</a>
-      <a class="nav-apply" href="#admission">Apply</a>
-    </nav>
+<nav aria-label="Main"><div class="nav-in">
+  <a class="brand" href="#top" aria-label="Shirdi Baba Academy home">
+    <svg width="26" height="26" viewBox="0 0 26 26" fill="none" aria-hidden="true"><circle cx="13" cy="13" r="2.6" fill="#b97e14"/><ellipse cx="13" cy="13" rx="11" ry="4.4" stroke="#171512" stroke-width="1.1"/><ellipse cx="13" cy="13" rx="11" ry="4.4" stroke="#2140c8" stroke-width="1.1" transform="rotate(60 13 13)"/><ellipse cx="13" cy="13" rx="11" ry="4.4" stroke="#171512" stroke-width="1.1" transform="rotate(120 13 13)"/></svg>
+    Shirdi Baba Academy</a>
+  <div class="nav-links">
+    <a class="u-draw" href="#services">Services</a><a class="u-draw" href="#courses">Courses</a>
+    <a class="u-draw" href="#about">About</a><a class="u-draw" href="#faq">FAQ</a>
+    <a class="u-draw" href="#contact">Contact</a>
+    <a class="u-draw" href="#" id="login-open">Login</a>
+    <a class="nav-cta" href="#admission">Apply</a>
   </div>
-</header>
+</div></nav>
 
-<main id="top">
-
-  <!-- Hero -->
-  <div class="hero wrap">
-    <h1>NEET and JEE,<br>taught properly.</h1>
-    <p class="sub">Coaching in Tiruchirappalli since 2014. Small batches, expert faculty, live doubt clearing.</p>
-    <div class="hero-actions">
-      <a class="btn" href="#admission">Apply for admission</a>
-      <a class="textlink" href="#courses">See the courses</a>
+<header class="hero" id="top"><div class="wrap">
+  <div class="hero-grid">
+    <div>
+      <p class="eyebrow rv">NEET and JEE coaching, Tiruchirappalli, since 2014</p>
+      <h1 class="rv" data-d="1">NEET. JEE.<br>Taught <span class="acc">properly.</span></h1>
+      <p class="lede rv" data-d="2">Live classes, live doubt clearing, and a mentor who knows your name.
+        Foundation to repeaters, in person and online, every day, 9 in the morning to 9 at night.</p>
+      <div class="hero-ctas rv" data-d="3">
+        <a class="btn" href="#admission">Request admission</a>
+        <a class="btn ghost" href="#courses">See the courses</a>
+      </div>
     </div>
-    <svg class="atom" viewBox="0 0 400 400" role="img" aria-label="Line drawing of an atom with three orbits">
-      <g class="spin">
-        <ellipse class="orbit orbit-a" cx="200" cy="200" rx="188" ry="72"/>
-        <circle class="electron" cx="388" cy="200" r="5"/>
+    <figure class="plate rv" data-d="2" id="plate" aria-label="Orbital diagram of the atom">
+      <span class="mark tl"></span><span class="mark tr"></span><span class="mark bl"></span><span class="mark br"></span>
+      <div class="fallback" aria-hidden="true">
+        <svg width="72%" viewBox="0 0 400 400" fill="none">
+          <circle cx="200" cy="200" r="26" fill="#b97e14"/>
+          <g stroke="#171512" stroke-width="1.4"><ellipse cx="200" cy="200" rx="168" ry="64"/><ellipse cx="200" cy="200" rx="168" ry="64" transform="rotate(60 200 200)"/><ellipse cx="200" cy="200" rx="168" ry="64" transform="rotate(120 200 200)"/></g>
+          <circle cx="368" cy="200" r="9" fill="#2140c8"/><circle cx="116" cy="54" r="9" fill="#2140c8"/><circle cx="116" cy="346" r="9" fill="#2140c8"/>
+        </svg>
+      </div>
+      <span class="plate-note mono">Physics, Chemistry<br>Biology, Maths</span>
+      <figcaption class="plate-tag mono"><b>Fig. 01</b>, The atom, our whole syllabus in one drawing</figcaption>
+    </figure>
+  </div>
+  <div class="fact-row rv">
+    <div class="fact"><div class="num">2014</div><div class="lab mono">Teaching since</div></div>
+    <div class="fact"><div class="num">VI to XII</div><div class="lab mono">Classes covered</div></div>
+    <div class="fact"><div class="num">7</div><div class="lab mono">Exam tracks</div></div>
+    <div class="fact"><div class="num">9 to 9</div><div class="lab mono">Open, every day</div></div>
+  </div>
+</div></header>
+
+<div class="strip"><div class="wrap strip-in">
+  <span class="mono">Subjects</span>
+  <span class="sub">Physics</span><span class="sub">Chemistry</span><span class="sub">Biology</span>
+  <span class="sub">Mathematics</span><span class="sub">Botany</span><span class="sub">Zoology</span>
+</div></div>
+
+<section id="services"><div class="wrap">
+  <div class="sec-head">
+    
+    <h2 class="rv" data-d="1">Four things,<br>done every day.</h2>
+  </div>
+  <div class="svc">
+    <article class="svc-row rv">
+      <span class="svc-num">01</span><h3>Online classes</h3>
+      <p>Live, interactive sessions from home, with recordings and study material available around the clock. Miss a class, not the concept.</p>
+      <svg class="diagram" viewBox="0 0 300 120" fill="none" aria-hidden="true">
+        <rect x="118" y="34" width="64" height="52" stroke="#171512" stroke-width="1.4"/>
+        <circle cx="150" cy="60" r="7" fill="#2140c8"/>
+        <g stroke="#8a8478" stroke-width="1.2"><path d="M118 44 52 24M118 60H44M118 76l-66 20M182 44l66-20M182 60h74M182 76l66 20"/></g>
+        <g fill="#fbf9f4" stroke="#171512" stroke-width="1.3"><circle cx="44" cy="22" r="9"/><circle cx="36" cy="60" r="9"/><circle cx="44" cy="98" r="9"/><circle cx="256" cy="22" r="9"/><circle cx="264" cy="60" r="9"/><circle cx="256" cy="98" r="9"/></g>
+        <g fill="#b97e14"><circle cx="44" cy="22" r="2.6"/><circle cx="36" cy="60" r="2.6"/><circle cx="44" cy="98" r="2.6"/><circle cx="256" cy="22" r="2.6"/><circle cx="264" cy="60" r="2.6"/><circle cx="256" cy="98" r="2.6"/></g>
+      </svg>
+    </article>
+    <article class="svc-row rv">
+      <span class="svc-num">02</span><h3>Expert faculty</h3>
+      <p>Subject specialists with 20+ years in the classroom. Small enough batches that your doubt gets answered in the same period it occurs to you.</p>
+      <svg class="diagram" viewBox="0 0 300 120" fill="none" aria-hidden="true">
+        <g stroke="#d8d2c2"><path d="M20 96h260M20 72h260M20 48h260M20 24h260"/></g>
+        <path d="M24 92 C90 88 120 40 176 34 S262 26 278 18" stroke="#2140c8" stroke-width="2.2"/>
+        <circle cx="176" cy="34" r="5" fill="#b97e14"/>
+        <g font-family="ui-monospace,monospace" font-size="10" fill="#8a8478"><text x="20" y="114">WEEK 1</text><text x="238" y="114">EXAM</text></g>
+      </svg>
+    </article>
+    <article class="svc-row rv">
+      <span class="svc-num">03</span><h3>Study materials</h3>
+      <p>Textbooks, reference books, practice papers and digital resources, curated topic by topic and updated to the latest exam pattern.</p>
+      <svg class="diagram" viewBox="0 0 300 120" fill="none" aria-hidden="true">
+        <g stroke="#171512" stroke-width="1.4">
+          <rect x="52" y="26" width="26" height="74"/><rect x="82" y="18" width="26" height="82"/><rect x="112" y="32" width="26" height="68"/>
+          <rect x="142" y="22" width="26" height="78" fill="#2140c8" stroke="#2140c8"/><rect x="172" y="30" width="26" height="70"/>
+          <path d="M206 100l14-72 24 6-14 66z"/>
+        </g>
+        <path d="M36 100h236" stroke="#171512" stroke-width="1.6"/>
+        <g stroke="#b97e14" stroke-width="2"><path d="M60 40h10M90 32h10M120 46h10M180 44h10"/></g>
+      </svg>
+    </article>
+    <article class="svc-row rv">
+      <span class="svc-num">04</span><h3>Career guidance</h3>
+      <p>A counselling team for the decisions after the rank: college selection, applications, and what each path actually leads to.</p>
+      <svg class="diagram" viewBox="0 0 300 120" fill="none" aria-hidden="true">
+        <path d="M30 96h70l40-34h60l34-40" stroke="#171512" stroke-width="1.6"/>
+        <g fill="#fbf9f4" stroke="#171512" stroke-width="1.4"><circle cx="30" cy="96" r="6"/><circle cx="100" cy="96" r="6"/><circle cx="140" cy="62" r="6"/><circle cx="200" cy="62" r="6"/></g>
+        <circle cx="234" cy="22" r="8" fill="#b97e14"/>
+        <g font-family="ui-monospace,monospace" font-size="10" fill="#8a8478"><text x="18" y="116">CLASS X</text><text x="196" y="116">COLLEGE</text></g>
+      </svg>
+    </article>
+  </div>
+</div></section>
+
+<section class="about" id="about"><div class="wrap">
+  <div class="about-grid">
+    <div>
+      
+      <h2 class="rv" data-d="1" style="margin-top:18px">A training centre<br>built around one student at a time.</h2>
+      <p class="rv" data-d="2">Since <strong>2014</strong>, Shirdi Baba Academy in Tiruchirappalli has prepared students for
+        <strong>NEET, JEE Main and JEE Advanced</strong> with personal mentorship, regular assessments and mock tests
+        that simulate the real exam hall, so the actual day feels familiar.</p>
+      <p class="rv" data-d="3">A stocked library, interactive doubt-clearing sessions, and scholarships and financial aid
+        for deserving students. Quality coaching should not depend on what a family can pay.</p>
+    </div>
+    <div class="mc rv" data-d="2">
+      <div><h3>Our mission</h3><p>To make serious NEET and JEE preparation accessible in Tiruchirappalli, expert teaching, honest assessment, and guidance that continues past the result.</p></div>
+      <div><h3>Our commitment</h3><p>Every student gets a mentor, a plan, and regular tests with performance analysis. If a concept is not clear, we teach it again. That is the whole policy.</p></div>
+      <div><h3>Best education training academy</h3><p>Foundation classes from VI, integrated school programs for XI and XII, and weekend batches for students who cannot leave their school.</p></div>
+    </div>
+  </div>
+  <figure class="pathway rv" aria-label="Course pathway from class VI to NEET and JEE">
+    <span class="mark tl"></span><span class="mark tr"></span><span class="mark bl"></span><span class="mark br"></span>
+    <svg class="diagram" viewBox="0 0 1060 190" fill="none" role="img" aria-label="Pathway: Foundation VI to X, Integrated XI and XII, then NEET, JEE Main, JEE Advanced">
+      <path d="M60 120 H700" stroke="#171512" stroke-width="1.6"/>
+      <path d="M700 120 C790 120 820 52 920 44M700 120 H920M700 120 C790 120 820 158 920 162" stroke="#8a8478" stroke-width="1.4"/>
+      <g font-family="Georgia,serif" font-size="30" fill="#171512">
+        <text x="60" y="86">VI to X</text><text x="330" y="86">XI and XII</text><text x="600" y="86">XII+</text>
       </g>
-      <g class="spin-r">
-        <ellipse class="orbit" cx="200" cy="200" rx="188" ry="72" transform="rotate(60 200 200)"/>
-        <circle class="electron" cx="294" cy="37" r="5"/>
+      <g font-family="ui-monospace,monospace" font-size="12" letter-spacing="2" fill="#8a8478">
+        <text x="60" y="156">FOUNDATION</text><text x="330" y="156">INTEGRATED</text><text x="600" y="156">REPEATERS</text>
       </g>
-      <g class="spin">
-        <ellipse class="orbit" cx="200" cy="200" rx="188" ry="72" transform="rotate(120 200 200)"/>
-        <circle class="electron" cx="106" cy="37" r="5"/>
+      <g fill="#fbf9f4" stroke="#171512" stroke-width="1.6"><circle cx="60" cy="120" r="8"/><circle cx="330" cy="120" r="8"/><circle cx="600" cy="120" r="8"/><circle cx="700" cy="120" r="8"/></g>
+      <circle cx="700" cy="120" r="3.4" fill="#b97e14"/>
+      <g font-family="Georgia,serif" font-style="italic" font-size="27">
+        <text x="936" y="54" fill="#1a33a3">NEET</text><text x="936" y="130" fill="#171512">JEE Main</text><text x="936" y="172" fill="#171512">JEE Advanced</text>
       </g>
-      <circle class="core" cx="200" cy="200" r="7"/>
+      <g fill="#2140c8"><circle cx="920" cy="44" r="6"/><circle cx="920" cy="120" r="6"/><circle cx="920" cy="162" r="6"/></g>
     </svg>
-    <div class="facts">
-      <div class="fact"><b>2014</b><span>Teaching since</span></div>
-      <div class="fact"><b>VI to XII</b><span>Classes covered</span></div>
-      <div class="fact"><b>7 days</b><span>Open every week</span></div>
-      <div class="fact"><b>9 to 9</b><span>Morning to night</span></div>
+    <figcaption class="plate-tag mono" style="position:static;margin-top:16px"><b>Fig. 02</b>, One pathway, class VI to the exam hall</figcaption>
+  </figure>
+</div></section>
+
+<section id="courses"><div class="wrap">
+  <div class="courses-grid">
+    <div class="courses-side">
+      
+      <h2 class="rv" data-d="1" style="margin-top:18px">Pick your<br>track.</h2>
+      <p class="rv" data-d="2">Seven tracks, one method: teach, test, analyse, repeat. Open a track to see who it is for.</p>
+      <p class="rv" data-d="3" style="margin-top:26px"><a class="link-arrow" href="#admission">Not sure? Talk to us first</a></p>
+    </div>
+    <div id="tracks">
+      <div class="track open"><button aria-expanded="true"><span class="t-num">T.01</span><h3>Foundation, VI to X</h3><span class="t-meta">School + concepts</span><span class="plus">+</span></button>
+        <div class="track-body"><div><p>Strong maths and science before the pressure starts. Concepts taught properly in classes VI to X, so XI does not arrive as a shock.</p>
+        <div class="chips"><span class="chip">Mathematics</span><span class="chip">Physics</span><span class="chip">Chemistry</span><span class="chip">Biology</span></div></div></div></div>
+      <div class="track"><button aria-expanded="false"><span class="t-num">T.02</span><h3>Integrated XI &amp; XII</h3><span class="t-meta">CBSE / State Board</span><span class="plus">+</span></button>
+        <div class="track-body"><div><p>School program and entrance coaching in one timetable, CBSE and State Board syllabus covered alongside NEET and JEE preparation, no double workload.</p>
+        <div class="chips"><span class="chip">CBSE</span><span class="chip">State Board</span><span class="chip">NEET</span><span class="chip">JEE</span></div></div></div></div>
+      <div class="track"><button aria-expanded="false"><span class="t-num">T.03</span><h3>Weekend programs</h3><span class="t-meta">Tuition + coaching</span><span class="plus">+</span></button>
+        <div class="track-body"><div><p>For students staying in their own school: CBSE and State Board tuition plus NEET and JEE coaching, concentrated into the weekend.</p>
+        <div class="chips"><span class="chip">Sat and Sun</span><span class="chip">Board tuition</span><span class="chip">NEET / JEE</span></div></div></div></div>
+      <div class="track"><button aria-expanded="false"><span class="t-num">T.04</span><h3>NEET</h3><span class="t-meta">Physics, Chemistry, Biology</span><span class="plus">+</span></button>
+        <div class="track-body"><div><p>Physics, Chemistry and Biology with the weightage the paper actually carries, Botany and Zoology drilled to NCERT line level, mocks under exam conditions.</p>
+        <div class="chips"><span class="chip">Botany</span><span class="chip">Zoology</span><span class="chip">Mock tests</span></div></div></div></div>
+      <div class="track"><button aria-expanded="false"><span class="t-num">T.05</span><h3>JEE Main</h3><span class="t-meta">Maths focus</span><span class="plus">+</span></button>
+        <div class="track-body"><div><p>Mathematics-led preparation with Physics and Chemistry, speed training, and chapter-wise tests that show exactly where marks are leaking.</p>
+        <div class="chips"><span class="chip">Mathematics</span><span class="chip">Physics</span><span class="chip">Chemistry</span></div></div></div></div>
+      <div class="track"><button aria-expanded="false"><span class="t-num">T.06</span><h3>JEE Advanced</h3><span class="t-meta">Deep problem solving</span><span class="plus">+</span></button>
+        <div class="track-body"><div><p>For students aiming past Main: multi-concept problems, proof-style thinking, and the patience Advanced papers reward.</p>
+        <div class="chips"><span class="chip">Advanced problems</span><span class="chip">Mentorship</span></div></div></div></div>
+      <div class="track"><button aria-expanded="false"><span class="t-num">T.07</span><h3>Repeaters, Board, KCET</h3><span class="t-meta">Second attempt, done right</span><span class="plus">+</span></button>
+        <div class="track-body"><div><p>A full year to fix what went wrong, repeaters batches, board-exam preparation, and KCET coaching with the same test-and-analyse cycle.</p>
+        <div class="chips"><span class="chip">Repeaters</span><span class="chip">Board</span><span class="chip">KCET</span></div></div></div></div>
     </div>
   </div>
+</div></section>
 
-  <!-- Services -->
-  <section class="section" id="services">
-    <div class="wrap">
-      <h2 class="reveal">Everything a serious student needs. Nothing else.</h2>
-      <div class="rows">
-        <div class="row reveal"><span class="num">01</span><h3>Online classes</h3><p>Live, interactive sessions from home, with recorded lectures and study material available around the clock.</p></div>
-        <div class="row reveal"><span class="num">02</span><h3>Expert faculty</h3><p>Experienced educators and subject specialists who know the exam, and know their students by name.</p></div>
-        <div class="row reveal"><span class="num">03</span><h3>Study materials</h3><p>Textbooks, reference books and practice papers, curated topic by topic and kept current with the latest exam pattern.</p></div>
-        <div class="row reveal"><span class="num">04</span><h3>Career guidance</h3><p>Help choosing colleges and courses, and honest advice on applications, from people who have done it before.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- About -->
-  <section class="section dark" id="about">
-    <div class="wrap">
-      <p class="statement reveal">A training centre built around one idea: <span class="dim">personal attention beats crowded classrooms.</span> Mentorship, mock tests under real exam conditions, and doubt clearing the moment a question arises.</p>
-      <div class="cols">
-        <div class="reveal">
-          <h3>Our mission</h3>
-          <p>To prepare students for NEET and JEE with innovative teaching and comprehensive material, in a place where every student is mentored, not just enrolled.</p>
-        </div>
-        <div class="reveal">
-          <h3>Our commitment</h3>
-          <p>A library stocked with reference books, regular assessments that build confidence, and scholarships and financial aid so cost never decides who gets to compete.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Courses -->
-  <section class="section" id="courses">
-    <div class="wrap courses-grid">
-      <div class="courses-head">
-        <h2 class="reveal">Courses</h2>
-        <p class="reveal">From Class VI foundations to the final repeat year. One path, no detours.</p>
-      </div>
-      <div>
-        <details class="track" open>
-          <summary><span class="t">Foundation</span><span class="meta">Classes VI to X</span><span class="plus" aria-hidden="true">+</span></summary>
-          <div class="body"><p>Strong basics in mathematics and science before the pressure years begin. Concepts first, speed later.</p></div>
-        </details>
-        <details class="track">
-          <summary><span class="t">Integrated XI and XII</span><span class="meta">CBSE and State Board</span><span class="plus" aria-hidden="true">+</span></summary>
-          <div class="body"><p>School syllabus and entrance preparation taught together, so board exams and NEET or JEE never compete for the same hour.</p></div>
-        </details>
-        <details class="track">
-          <summary><span class="t">Weekend programs</span><span class="meta">Tuition plus coaching</span><span class="plus" aria-hidden="true">+</span></summary>
-          <div class="body"><p>CBSE and State Board tuition with NEET and JEE coaching on weekends, for students who cannot attend on weekdays.</p></div>
-        </details>
-        <details class="track">
-          <summary><span class="t">NEET</span><span class="meta">Physics, Chemistry, Biology</span><span class="plus" aria-hidden="true">+</span></summary>
-          <div class="body"><p>Complete coverage of the three subjects, regular tests, and performance analysis after every mock.</p></div>
-        </details>
-        <details class="track">
-          <summary><span class="t">JEE Main and Advanced</span><span class="meta">Physics, Chemistry, Mathematics</span><span class="plus" aria-hidden="true">+</span></summary>
-          <div class="body"><p>Problem solving at Advanced depth, with Main pattern practice built into the same schedule.</p></div>
-        </details>
-        <details class="track">
-          <summary><span class="t">Repeaters</span><span class="meta">One focused year</span><span class="plus" aria-hidden="true">+</span></summary>
-          <div class="body"><p>A full year devoted to the entrance exam alone. No school syllabus, no distractions, just the rank.</p></div>
-        </details>
-        <details class="track">
-          <summary><span class="t">Board and KCET</span><span class="meta">Exam tracks</span><span class="plus" aria-hidden="true">+</span></summary>
-          <div class="body"><p>Dedicated preparation for board examinations and KCET, alongside the main entrance tracks.</p></div>
-        </details>
-      </div>
-    </div>
-  </section>
-
-  <!-- Why us -->
-  <section class="section mist" id="why">
-    <div class="wrap">
-      <h2 class="reveal">Why students stay.</h2>
-      <p class="lede reveal">Personalised mentorship, experienced faculty, and a record in NEET, JEE Main and JEE Advanced.</p>
-      <div class="rows">
-        <div class="row reveal"><span class="num">01</span><h3>Flexible online classes</h3><p>Live sessions and recordings, so a missed class is never a missed topic.</p></div>
-        <div class="row reveal"><span class="num">02</span><h3>Comprehensive materials</h3><p>Extensive, up-to-date resources for every chapter, in print and online.</p></div>
-        <div class="row reveal"><span class="num">03</span><h3>Mentorship programs</h3><p>One-to-one guidance and a study plan tailored to each student.</p></div>
-        <div class="row reveal"><span class="num">04</span><h3>Regular tests</h3><p>Frequent assessments with performance analysis, under real exam conditions.</p></div>
-        <div class="row reveal"><span class="num">05</span><h3>Experienced faculty</h3><p>A team with more than twenty years of teaching behind it.</p></div>
-        <div class="row reveal"><span class="num">06</span><h3>Career counseling</h3><p>Guidance on colleges, courses and applications, start to finish.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Gallery, events, news -->
-  <section class="section" id="gallery">
-    <div class="wrap split">
-      <div>
-        <h2 class="reveal">Gallery</h2>
-        <ul class="index">
-          <li class="reveal"><span class="what">NEET group discussion</span><span class="where">NEET</span></li>
-          <li class="reveal"><span class="what">NEET study group</span><span class="where">NEET</span></li>
-          <li class="reveal"><span class="what">JEE questionnaire session</span><span class="where">JEE Main</span></li>
-        </ul>
-        <p class="note reveal">Sessions led by our faculty, including the JEE questionnaire series by Karthikeyan A. Photographs are shared with enrolled students and parents.</p>
-      </div>
-      <div>
-        <h2 class="reveal">Events and news</h2>
-        <ul class="index">
-          <li class="reveal"><span class="what">Upcoming events</span><span class="where">None scheduled</span></li>
-          <li class="reveal"><span class="what">Latest news</span><span class="where">Nothing new</span></li>
-        </ul>
-        <p class="note reveal">Workshops, career days and cultural events are announced here when scheduled. For anything urgent, call <a href="tel:+919487790466">+91 94877 90466</a>.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- FAQ -->
-  <section class="section dark" id="faq">
-    <div class="wrap">
-      <h2 class="reveal">Questions, answered.</h2>
-      <div class="faq" style="margin-top:56px">
-        <details class="reveal">
-          <summary>Which subjects do you teach?<span class="plus" aria-hidden="true">+</span></summary>
-          <div class="body">For NEET: Physics, Chemistry and Biology. For JEE: Physics, Chemistry and Mathematics, with particular depth in Mathematics.</div>
-        </details>
-        <details class="reveal">
-          <summary>How personal is the teaching?<span class="plus" aria-hidden="true">+</span></summary>
-          <div class="body">Every student gets a mentor and a study plan shaped around their strengths, their weak chapters and their target exam.</div>
-        </details>
-        <details class="reveal">
-          <summary>Are online classes live?<span class="plus" aria-hidden="true">+</span></summary>
-          <div class="body">Yes. Classes are taught live and interactive, then recorded so students can revisit any topic at any time.</div>
-        </details>
-        <details class="reveal">
-          <summary>How are students assessed?<span class="plus" aria-hidden="true">+</span></summary>
-          <div class="body">Regular tests and full mock exams under real conditions, followed by performance analysis that shows exactly where marks are being lost.</div>
-        </details>
-        <details class="reveal">
-          <summary>Are scholarships available?<span class="plus" aria-hidden="true">+</span></summary>
-          <div class="body">Yes, scholarships and financial aid are available for deserving students. Contact the office at <a href="mailto:shirdibabaacad@gmail.com">shirdibabaacad@gmail.com</a> or <a href="tel:+919487790466">+91 94877 90466</a> to discuss eligibility.</div>
-        </details>
-      </div>
-    </div>
-  </section>
-
-  <!-- Admission -->
-  <section class="section" id="admission">
-    <div class="wrap">
-      <h2 class="reveal">Apply for admission.</h2>
-      <p class="lede reveal">Fill this in and the office will call you back. Already applied? <a href="#contact">Check your admission status</a> with the office.</p>
-      <form id="admission-form" novalidate>
-        <fieldset>
-          <legend>Academic details</legend>
-          <div class="grid">
-            <div class="field"><label for="a-school">School</label><input id="a-school" name="school" type="text" autocomplete="organization"></div>
-            <div class="field"><label for="a-class">Class</label>
-              <select id="a-class" name="class">
-                <option>VI</option><option>VII</option><option>VIII</option><option>IX</option><option>X</option>
-                <option>XI</option><option>XII</option><option>XII-JA</option>
-              </select></div>
-            <div class="field"><label for="a-section">Section</label><input id="a-section" name="section" type="text"></div>
-            <div class="field"><label for="a-date">Admission date</label><input id="a-date" name="admission-date" type="date"></div>
-            <div class="field full"><label for="a-category">Category</label>
-              <select id="a-category" name="category">
-                <option>NEET</option><option>JEE MAIN</option><option>JEE ADVANCED</option><option>FOUNDATION</option>
-                <option>REPEATERS</option><option>BOARD</option><option>KCET</option>
-              </select></div>
-          </div>
-        </fieldset>
-        <fieldset>
-          <legend>Student details</legend>
-          <div class="grid">
-            <div class="field"><label for="s-name">Full name</label><input id="s-name" name="student-name" type="text" autocomplete="name" required></div>
-            <div class="field"><label for="s-gender">Gender</label>
-              <select id="s-gender" name="gender"><option>Female</option><option>Male</option><option>Other</option></select></div>
-            <div class="field"><label for="s-dob">Date of birth</label><input id="s-dob" name="dob" type="date"></div>
-            <div class="field"><label for="s-blood">Blood group</label><input id="s-blood" name="blood-group" type="text" placeholder="For example, O positive"></div>
-            <div class="field"><label for="s-mobile">Mobile</label><input id="s-mobile" name="mobile" type="tel" autocomplete="tel" required></div>
-            <div class="field"><label for="s-email">Email</label><input id="s-email" name="email" type="email" autocomplete="email"></div>
-            <div class="field"><label for="s-tongue">Mother tongue</label><input id="s-tongue" name="mother-tongue" type="text"></div>
-            <div class="field"><label for="s-religion">Religion</label><input id="s-religion" name="religion" type="text"></div>
-            <div class="field"><label for="s-caste">Caste</label><input id="s-caste" name="caste" type="text"></div>
-            <div class="field"><label for="s-photo">Student photo</label><input id="s-photo" name="student-photo" type="file" accept="image/*"></div>
-            <div class="field full"><label for="s-address">Address</label><input id="s-address" name="address" type="text" autocomplete="street-address"></div>
-            <div class="field"><label for="s-city">City</label><input id="s-city" name="city" type="text" autocomplete="address-level2"></div>
-            <div class="field"><label for="s-state">State</label><input id="s-state" name="state" type="text" autocomplete="address-level1"></div>
-            <div class="field full"><label for="s-prev">Previous school</label><input id="s-prev" name="previous-school" type="text"></div>
-          </div>
-        </fieldset>
-        <fieldset>
-          <legend>Guardian details</legend>
-          <div class="grid">
-            <div class="field"><label for="g-name">Guardian name</label><input id="g-name" name="guardian-name" type="text"></div>
-            <div class="field"><label for="g-relation">Relation to student</label><input id="g-relation" name="relation" type="text"></div>
-            <div class="field"><label for="g-father">Father name</label><input id="g-father" name="father-name" type="text"></div>
-            <div class="field"><label for="g-mother">Mother name</label><input id="g-mother" name="mother-name" type="text"></div>
-            <div class="field"><label for="g-occupation">Occupation</label><input id="g-occupation" name="occupation" type="text"></div>
-            <div class="field"><label for="g-income">Annual income</label><input id="g-income" name="income" type="text" inputmode="numeric"></div>
-            <div class="field"><label for="g-education">Education</label><input id="g-education" name="education" type="text"></div>
-            <div class="field"><label for="g-photo">Guardian photo</label><input id="g-photo" name="guardian-photo" type="file" accept="image/*"></div>
-            <div class="field"><label for="g-email">Email</label><input id="g-email" name="guardian-email" type="email"></div>
-            <div class="field"><label for="g-mobile">Mobile</label><input id="g-mobile" name="guardian-mobile" type="tel"></div>
-            <div class="field full"><label for="g-address">Address</label><input id="g-address" name="guardian-address" type="text"></div>
-            <div class="field"><label for="g-city">City</label><input id="g-city" name="guardian-city" type="text"></div>
-            <div class="field"><label for="g-state">State</label><input id="g-state" name="guardian-state" type="text"></div>
-            <div class="field full"><label for="docs">Upload documents</label><input id="docs" name="documents" type="file" multiple></div>
-          </div>
-        </fieldset>
-        <div class="form-foot">
-          <button class="btn" type="submit">Submit application</button>
-          <p class="form-msg" id="admission-msg" role="status"></p>
-        </div>
-      </form>
-    </div>
-  </section>
-
-  <!-- Contact -->
-  <section class="section mist" id="contact">
-    <div class="wrap split">
-      <div>
-        <h2 class="reveal">Talk to us.</h2>
-        <p class="lede reveal">Open Monday to Sunday, 9 in the morning to 9 at night.</p>
-        <div class="offices">
-          <div class="office reveal">
-            <h3>Tiruchirappalli</h3>
-            <p>23, EB Colony, Khajamalai,<br>Tiruchirappalli - 620023</p>
-            <p><a href="https://www.google.com/maps/search/?api=1&amp;query=23+EB+Colony+Khajamalai+Tiruchirappalli+620023" target="_blank" rel="noopener">Open in Maps</a></p>
-          </div>
-          <div class="office reveal">
-            <h3>Neyveli</h3>
-            <p>Shirdi Baba Academy, Neyveli</p>
-            <p><a href="https://www.google.com/maps/search/?api=1&amp;query=Shirdi+Baba+Academy+Neyveli" target="_blank" rel="noopener">Open in Maps</a></p>
-          </div>
-          <div class="office reveal">
-            <h3>Direct</h3>
-            <p><a href="tel:+919487790466">+91 94877 90466</a></p>
-            <p><a href="mailto:shirdibabaacad@gmail.com">shirdibabaacad@gmail.com</a></p>
-          </div>
-        </div>
-      </div>
-      <form id="contact-form" novalidate style="margin-top:8px">
-        <div class="field" style="margin-bottom:20px"><label for="c-name">Name</label><input id="c-name" name="name" type="text" autocomplete="name" required></div>
-        <div class="field" style="margin-bottom:20px"><label for="c-email">Email</label><input id="c-email" name="email" type="email" autocomplete="email"></div>
-        <div class="field" style="margin-bottom:20px"><label for="c-phone">Phone</label><input id="c-phone" name="phone" type="tel" autocomplete="tel"></div>
-        <div class="field" style="margin-bottom:20px"><label for="c-subject">Subject</label><input id="c-subject" name="subject" type="text"></div>
-        <div class="field" style="margin-bottom:28px"><label for="c-message">Message</label><textarea id="c-message" name="message"></textarea></div>
-        <button class="btn" type="submit">Send message</button>
-        <p class="form-msg" id="contact-msg" role="status" style="margin-top:16px"></p>
-      </form>
-    </div>
-  </section>
-
-</main>
-
-<footer>
-  <div class="wrap">
-    <nav class="foot-links" aria-label="Footer">
-      <a href="#top">Home</a>
-      <a href="#services">Services</a>
-      <a href="#gallery">Events</a>
-      <a href="#about">About us</a>
-      <a href="#faq">FAQ</a>
-      <a href="#admission">Online admission</a>
-      <a href="#gallery">Gallery</a>
-      <a href="#gallery">News</a>
-      <a href="#contact">Contact us</a>
-      <a href="#" id="login-open-foot">Login</a>
-    </nav>
-    <div class="foot-base">
-      <span>Copyright Shirdi Baba Academy.</span>
-      <span>Tiruchirappalli and Neyveli</span>
-    </div>
+<section class="why"><div class="wrap">
+  <div class="sec-head">
+    
+    <h2 class="rv" data-d="1">Proven method.<br>Honest scores.</h2>
   </div>
-</footer>
+  <div class="why-grid">
+    <article class="why-cell rv"><span class="mono">W.01</span><h3>Flexible online classes</h3><p>Live interactive sessions and recorded lectures, so learning continues from home without losing the classroom.</p></article>
+    <article class="why-cell rv" data-d="1"><span class="mono">W.02</span><h3>Comprehensive study materials</h3><p>Extensive, up-to-date resources for every topic, revised as exam patterns change.</p></article>
+    <article class="why-cell rv" data-d="2"><span class="mono">W.03</span><h3>Mentorship programs</h3><p>One-on-one guidance and a study plan tailored to the student, reviewed as scores move.</p></article>
+    <article class="why-cell rv"><span class="mono">W.04</span><h3>Regular tests &amp; assessments</h3><p>Frequent tests with performance analysis, weak chapters found early, while they are cheap to fix.</p></article>
+    <article class="why-cell rv" data-d="1"><span class="mono">W.05</span><h3>Experienced faculty team</h3><p>Highly qualified educators with 20+ years of teaching, dedicated to each student's goals.</p></article>
+    <article class="why-cell rv" data-d="2"><span class="mono">W.06</span><h3>Career counseling</h3><p>Guidance from college selection to applications, so the rank turns into the right seat.</p></article>
+  </div>
+  <div class="cycle">
+    <div class="rv">
+      
+      <h2 style="margin-top:16px;font-size:clamp(1.9rem,3.4vw,2.7rem)">Teach. Test. Analyse. Repeat.</h2>
+      <p>Every chapter ends in a test. Every test ends in analysis. The next week's teaching is planned from what the analysis shows, not from a fixed calendar.</p>
+    </div>
+    <svg class="diagram rv" data-d="1" viewBox="0 0 560 260" fill="none" role="img" aria-label="Test cycle diagram: teach, test, analyse, revise, repeat">
+      <circle cx="280" cy="130" r="86" stroke="#d8d2c2" stroke-width="1.4" stroke-dasharray="3 6"/>
+      <path d="M366 130 A86 86 0 0 1 280 216" stroke="#2140c8" stroke-width="2.4"/>
+      <path d="M280 216 A86 86 0 0 1 194 130" stroke="#171512" stroke-width="1.6"/>
+      <path d="M194 130 A86 86 0 0 1 280 44" stroke="#171512" stroke-width="1.6"/>
+      <path d="M280 44 A86 86 0 0 1 366 130" stroke="#b97e14" stroke-width="2.4"/>
+      <g font-family="Georgia,serif" font-size="24" fill="#171512">
+        <text x="252" y="30">Teach</text><text x="388" y="138">Test</text><text x="238" y="248">Analyse</text><text x="96" y="138">Revise</text>
+      </g>
+      <g fill="#fbf9f4" stroke="#171512" stroke-width="1.6"><circle cx="280" cy="44" r="7"/><circle cx="366" cy="130" r="7"/><circle cx="280" cy="216" r="7"/><circle cx="194" cy="130" r="7"/></g>
+      <circle cx="280" cy="130" r="4" fill="#b97e14"/>
+      <text x="280" y="138" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" letter-spacing="2" fill="#8a8478">WEEKLY</text>
+    </svg>
+  </div>
+</div></section>
 
-<dialog id="login-dialog" aria-labelledby="login-title">
-  <button class="dialog-close" id="login-close" aria-label="Close">&times;</button>
-  <h2 id="login-title">Student login</h2>
-  <p>Use the username and password issued by the academy office.</p>
-  <form id="login-form" novalidate>
-    <div class="field"><label for="l-user">Username</label><input id="l-user" name="username" type="text" autocomplete="username"></div>
-    <div class="field"><label for="l-pass">Password</label><input id="l-pass" name="password" type="password" autocomplete="current-password"></div>
-    <button class="btn" type="submit">Log in</button>
-    <p class="form-msg" id="login-msg" role="status"></p>
-  </form>
+<section id="gallery"><div class="wrap">
+  <div class="sec-head">
+    
+    <h2 class="rv" data-d="1">From the classroom.</h2>
+    <p class="lede rv" data-d="2">No stock photographs of other people's students. This index lists what actually happens here.</p>
+  </div>
+  <div class="idx rv">
+    <div class="idx-row"><span class="mono">Gallery, NEET</span><div><h3>NEET group discussion</h3><p>Students working through Biology questions together, the way the exam's group study actually looks.</p></div><span class="tag">NEET</span></div>
+    <div class="idx-row"><span class="mono">Gallery, JEE Main</span><div><h3>JEE questionnaire session</h3><p>A questionnaire session led by Karthikeyan A, timed problems, discussed line by line.</p></div><span class="tag">JEE Main</span></div>
+    <div class="idx-row"><span class="mono">Events</span><div><h3>Workshops, career days, cultural festivals</h3><p>Leadership summits and career days run through the year. No upcoming events are listed right now, call us for the next date.</p></div><span class="tag">None listed</span></div>
+    <div class="idx-row"><span class="mono">Announcements</span><div><h3>News</h3><p>No news posts yet. Announcements go to students and parents directly, first.</p></div><span class="tag">Quiet</span></div>
+  </div>
+</div></section>
+
+<section class="faq" id="faq"><div class="wrap">
+  <div class="sec-head">
+    
+    <h2 class="rv" data-d="1">Asked by every<br>parent.</h2>
+  </div>
+  <div class="faq-list" id="faqs">
+    <div class="faq-item open"><button aria-expanded="true"><span class="q-num">Q.01</span><h3>Which subjects do you cover?</h3><span class="plus">+</span></button>
+      <div class="faq-body"><div><p>For NEET: Physics, Chemistry and Biology, with Botany and Zoology taught to NCERT depth. For JEE: Mathematics at the centre, with Physics and Chemistry. Foundation classes cover school maths and science from class VI.</p></div></div></div>
+    <div class="faq-item"><button aria-expanded="false"><span class="q-num">Q.02</span><h3>How personal is the attention?</h3><span class="plus">+</span></button>
+      <div class="faq-body"><div><p>Every student is assigned a mentor and a tailored study plan. Progress is reviewed from test analysis, and the plan changes when the scores do.</p></div></div></div>
+    <div class="faq-item"><button aria-expanded="false"><span class="q-num">Q.03</span><h3>Are online classes live or recorded?</h3><span class="plus">+</span></button>
+      <div class="faq-body"><div><p>Both. Classes run live and interactive, with live doubt clarification, and recordings plus study material stay available around the clock.</p></div></div></div>
+    <div class="faq-item"><button aria-expanded="false"><span class="q-num">Q.04</span><h3>How are students assessed?</h3><span class="plus">+</span></button>
+      <div class="faq-body"><div><p>Regular chapter tests, full mock tests under exam conditions, and performance analysis after each, so weak areas surface early, not in the final month.</p></div></div></div>
+    <div class="faq-item"><button aria-expanded="false"><span class="q-num">Q.05</span><h3>Are scholarships available?</h3><span class="plus">+</span></button>
+      <div class="faq-body"><div><p>Yes, scholarships and financial aid support deserving students. Contact the academy office and we will walk you through eligibility.</p></div></div></div>
+  </div>
+</div></section>
+
+<section id="admission"><div class="wrap">
+  <div class="adm-grid">
+    <div class="adm-side">
+      
+      <h2 class="rv" data-d="1" style="margin-top:18px">Request<br>admission.</h2>
+      <p class="rv" data-d="2">Fill this in and the office will call you back. Prefer to talk first?
+        <a class="u-draw" href="tel:+919487790466">+91 94877 90466</a>, any day 9 to 9.
+        Already applied? Ask the office to check your admission status.</p>
+      <div class="steps rv" data-d="3">
+        <div><span class="mono">Step 1</span><span>Academic details, class and track</span></div>
+        <div><span class="mono">Step 2</span><span>Student details</span></div>
+        <div><span class="mono">Step 3</span><span>Previous school &amp; guardian</span></div>
+        <div><span class="mono">Step 4</span><span>Documents, then we call you</span></div>
+      </div>
+    </div>
+    <form id="adm-form" class="rv" data-d="1" novalidate>
+      <fieldset class="fs"><legend><b>A</b> · Academic</legend><div class="fields">
+        <div class="field"><label for="a-school">School</label><input id="a-school" name="school" autocomplete="organization"></div>
+        <div class="field"><label for="a-class">Class</label><select id="a-class" name="class">
+          <option>VI</option><option>VII</option><option>VIII</option><option>IX</option><option>X</option>
+          <option>XI</option><option selected>XII</option><option>XII-JA</option></select></div>
+        <div class="field"><label for="a-section">Section</label><input id="a-section" name="section"></div>
+        <div class="field"><label for="a-date">Admission date</label><input id="a-date" name="date" type="date"></div>
+        <div class="field full"><label for="a-cat">Category</label><select id="a-cat" name="category">
+          <option>NEET</option><option>JEE MAIN</option><option>JEE ADVANCED</option><option>FOUNDATION</option>
+          <option>REPEATERS</option><option>BOARD</option><option>KCET</option></select></div>
+      </div></fieldset>
+      <fieldset class="fs"><legend><b>B</b> · Student</legend><div class="fields">
+        <div class="field"><label for="s-name">Student name</label><input id="s-name" name="student" autocomplete="name"></div>
+        <div class="field"><label for="s-gender">Gender</label><select id="s-gender" name="gender"><option>Female</option><option>Male</option><option>Other</option></select></div>
+        <div class="field"><label for="s-dob">Birthday</label><input id="s-dob" name="dob" type="date"></div>
+        <div class="field"><label for="s-blood">Blood group</label><select id="s-blood" name="blood">
+          <option>A+</option><option>A−</option><option>B+</option><option>B−</option><option>O+</option><option>O−</option><option>AB+</option><option>AB−</option></select></div>
+        <div class="field"><label for="s-mobile">Mobile</label><input id="s-mobile" name="mobile" type="tel" autocomplete="tel"></div>
+        <div class="field"><label for="s-email">Email</label><input id="s-email" name="email" type="email" autocomplete="email"></div>
+        <div class="field"><label for="s-tongue">Mother tongue</label><input id="s-tongue" name="tongue"></div>
+        <div class="field"><label for="s-religion">Religion</label><input id="s-religion" name="religion"></div>
+        <div class="field"><label for="s-caste">Caste</label><input id="s-caste" name="caste"></div>
+        <div class="field"><label for="s-photo">Student photo</label><input id="s-photo" name="photo" type="file" accept="image/*"></div>
+        <div class="field full"><label for="s-addr">Address</label><input id="s-addr" name="address" autocomplete="street-address"></div>
+        <div class="field"><label for="s-city">City</label><input id="s-city" name="city"></div>
+        <div class="field"><label for="s-state">State</label><input id="s-state" name="state"></div>
+      </div></fieldset>
+      <fieldset class="fs"><legend><b>C</b> · Previous school &amp; guardian</legend><div class="fields">
+        <div class="field full"><label for="p-school">Previous school</label><input id="p-school" name="prev-school"></div>
+        <div class="field"><label for="g-name">Guardian name</label><input id="g-name" name="guardian"></div>
+        <div class="field"><label for="g-rel">Relation</label><input id="g-rel" name="relation" placeholder="Father / Mother / Other"></div>
+        <div class="field"><label for="g-father">Father's name</label><input id="g-father" name="father"></div>
+        <div class="field"><label for="g-mother">Mother's name</label><input id="g-mother" name="mother"></div>
+        <div class="field"><label for="g-occ">Occupation</label><input id="g-occ" name="occupation"></div>
+        <div class="field"><label for="g-income">Annual income</label><input id="g-income" name="income" inputmode="numeric"></div>
+        <div class="field"><label for="g-edu">Education</label><input id="g-edu" name="education"></div>
+        <div class="field"><label for="g-mobile">Guardian mobile</label><input id="g-mobile" name="g-mobile" type="tel"></div>
+        <div class="field"><label for="g-email">Guardian email</label><input id="g-email" name="g-email" type="email"></div>
+        <div class="field"><label for="g-photo">Guardian photo</label><input id="g-photo" name="g-photo" type="file" accept="image/*"></div>
+        <div class="field full"><label for="g-addr">Guardian address</label><input id="g-addr" name="g-address"></div>
+        <div class="field"><label for="g-city">City</label><input id="g-city" name="g-city"></div>
+        <div class="field"><label for="g-state">State</label><input id="g-state" name="g-state"></div>
+        <div class="field full"><label for="docs">Upload documents</label><input id="docs" name="documents" type="file" multiple></div>
+      </div></fieldset>
+      <button class="btn" type="submit">Submit admission request</button>
+      <p class="form-note" id="adm-note">This preview form does not send data anywhere. To apply today, call
+        <a href="tel:+919487790466">+91 94877 90466</a> or write to <a href="mailto:shirdibabaacad@gmail.com">shirdibabaacad@gmail.com</a>.</p>
+    </form>
+  </div>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+  <div class="sec-head">
+    
+    <h2 class="rv" data-d="1">Start a conversation.</h2>
+  </div>
+  <div class="contact-grid">
+    <div class="rv">
+      <p class="big-contact"><a class="u-draw" href="tel:+919487790466">+91 94877 90466</a><br>
+      <a class="u-draw" href="mailto:shirdibabaacad@gmail.com">shirdibabaacad@gmail.com</a></p>
+      <p style="color:var(--soft);margin-top:20px">Monday to Sunday, 9am to 9pm.<br>
+      <a class="link-arrow" href="https://www.google.com/maps/search/?api=1&amp;query=Shirdi+Baba+Academy+Khajamalai+Tiruchirappalli" target="_blank" rel="noopener">Find us on Maps</a></p>
+      <div class="office" style="margin-top:36px"><span class="mono">Corporate office</span>
+        <h3>Tiruchirappalli</h3><p>23, EB Colony, Khajamalai,<br>Tiruchirappalli 620023</p></div>
+      <div class="office"><span class="mono">Live working office</span>
+        <h3>Trichy</h3><p>Classes and doubt sessions run from our Trichy centre.</p></div>
+      <div class="office"><span class="mono">Also at</span>
+        <h3>Neyveli</h3><p>Contact address listed for Neyveli, call the office for directions.</p></div>
+    </div>
+    <form id="contact-form" class="rv" data-d="1" novalidate>
+      <fieldset class="fs"><legend><b>✎</b> · Write to us</legend><div class="fields">
+        <div class="field"><label for="c-name">Name</label><input id="c-name" name="name" autocomplete="name"></div>
+        <div class="field"><label for="c-email">Email</label><input id="c-email" name="email" type="email" autocomplete="email"></div>
+        <div class="field"><label for="c-phone">Phone</label><input id="c-phone" name="phone" type="tel" autocomplete="tel"></div>
+        <div class="field"><label for="c-subject">Subject</label><input id="c-subject" name="subject"></div>
+        <div class="field full"><label for="c-msg">Message</label><textarea id="c-msg" name="message"></textarea></div>
+      </div></fieldset>
+      <button class="btn" type="submit">Send message</button>
+      <p class="form-note" id="contact-note">Preview form, nothing is sent. Email and phone above reach the office directly.</p>
+    </form>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <p class="foot-cta rv">Your rank is<br>taught, not wished.</p>
+  <p style="margin-top:30px" class="rv" data-d="1"><a class="btn" href="#admission" style="background:var(--paper);color:var(--ink);border-color:var(--paper)">Request admission</a></p>
+  <div class="foot-grid">
+    <div><span class="mono">Shirdi Baba Academy</span>
+      <p>NEET &amp; JEE coaching in Tiruchirappalli since 2014. Foundation VI to X, integrated XI and XII, weekend and repeaters batches.</p></div>
+    <div><span class="mono">Quick links</span>
+      <a href="#top">Home</a><a href="#services">Services</a><a href="#about">About Us</a><a href="#courses">Courses</a></div>
+    <div><span class="mono">More</span>
+      <a href="#gallery">Gallery</a><a href="#gallery">Events</a><a href="#gallery">News</a><a href="#faq">FAQ</a></div>
+    <div><span class="mono">Reach us</span>
+      <a href="#admission">Online Admission</a><a href="#contact">Contact Us</a>
+      <a href="#" id="login-open-2">Login</a>
+      <a href="tel:+919487790466">+91 94877 90466</a></div>
+  </div>
+  <div class="foot-base">
+    <span>© Shirdi Baba Academy, Tiruchirappalli</span>
+    <span>Mon to Sun, 9am to 9pm</span>
+    <span>Facebook, Instagram, LinkedIn, Pinterest, Twitter, YouTube</span>
+  </div>
+</div></footer>
+
+<dialog id="login" aria-labelledby="login-title">
+  <button class="dlg-close" id="login-close" aria-label="Close">×</button>
+  <div class="dlg-in">
+    
+    <h3 id="login-title">Welcome back.</h3>
+    <p>Use the username issued by the academy office. Forgotten it? Call +91 94877 90466.</p>
+    <form id="login-form" novalidate>
+      <div class="field"><label for="l-user">Username</label><input id="l-user" name="username" autocomplete="username"></div>
+      <div class="field"><label for="l-pass">Password</label><input id="l-pass" name="password" type="password" autocomplete="current-password"></div>
+      <button class="btn" type="submit" style="justify-content:center">Log in</button>
+      <p class="form-note" id="login-note" style="margin:0"></p>
+    </form>
+  </div>
 </dialog>
 
 <script>
 (function(){
   "use strict";
-  var nav = document.getElementById('nav');
-  function onScroll(){ nav.classList.toggle('scrolled', window.scrollY > 8); }
-  window.addEventListener('scroll', onScroll, {passive:true});
-  onScroll();
-
-  var reveals = document.querySelectorAll('.reveal');
-  function showAll(){ reveals.forEach(function(el){ el.classList.add('in'); }); }
-  if ('IntersectionObserver' in window) {
-    var io = new IntersectionObserver(function(entries){
-      entries.forEach(function(e){
-        if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+  /* reveals, enhancement only */
+  var io = ("IntersectionObserver" in window) ? new IntersectionObserver(function(es){
+    es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); } });
+  },{threshold:.12, rootMargin:"0px 0px -6% 0px"}) : null;
+  document.querySelectorAll(".rv").forEach(function(el){
+    if(io) io.observe(el); else el.classList.add("in");
+  });
+  /* accordions (tracks + faq), interruptible */
+  function accordion(rootSel, itemSel){
+    var root=document.querySelector(rootSel); if(!root) return;
+    root.querySelectorAll(itemSel+">button").forEach(function(btn){
+      btn.addEventListener("click",function(){
+        var item=btn.parentElement, was=item.classList.contains("open");
+        root.querySelectorAll(itemSel+".open").forEach(function(o){
+          o.classList.remove("open"); o.querySelector("button").setAttribute("aria-expanded","false");
+        });
+        if(!was){ item.classList.add("open"); btn.setAttribute("aria-expanded","true"); }
       });
-    }, {threshold: 0.12, rootMargin: '0px 0px -6% 0px'});
-    reveals.forEach(function(el){ io.observe(el); });
-    setTimeout(showAll, 4000);
-  } else { showAll(); }
-
-  var dialog = document.getElementById('login-dialog');
-  function openLogin(e){
-    e.preventDefault();
-    if (dialog.showModal) { dialog.showModal(); }
-    var u = document.getElementById('l-user');
-    if (u) { u.focus(); }
-  }
-  ['login-open','login-open-foot'].forEach(function(id){
-    var el = document.getElementById(id);
-    if (el) { el.addEventListener('click', openLogin); }
-  });
-  document.getElementById('login-close').addEventListener('click', function(){ dialog.close(); });
-  dialog.addEventListener('click', function(e){
-    var r = dialog.getBoundingClientRect();
-    if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) { dialog.close(); }
-  });
-
-  function demoForm(formId, msgId, text){
-    var form = document.getElementById(formId);
-    var msg = document.getElementById(msgId);
-    form.addEventListener('submit', function(e){
-      e.preventDefault();
-      msg.textContent = text;
     });
   }
-  demoForm('admission-form','admission-msg',
-    'This preview does not send applications. To apply today, call +91 94877 90466 or write to shirdibabaacad@gmail.com.');
-  demoForm('contact-form','contact-msg',
-    'This preview does not send messages. Reach the office at +91 94877 90466 or shirdibabaacad@gmail.com.');
-  demoForm('login-form','login-msg',
-    'Student login opens on the academy portal. Ask the office if you need your credentials reset.');
+  accordion("#tracks",".track"); accordion("#faqs",".faq-item");
+  /* login dialog */
+  var dlg=document.getElementById("login");
+  function openDlg(e){ e.preventDefault(); if(dlg.showModal) dlg.showModal(); }
+  ["login-open","login-open-2"].forEach(function(id){
+    var el=document.getElementById(id); if(el) el.addEventListener("click",openDlg);
+  });
+  document.getElementById("login-close").addEventListener("click",function(){ dlg.close(); });
+  dlg.addEventListener("click",function(e){ if(e.target===dlg) dlg.close(); });
+  /* demo forms, honest notes, no data sent */
+  function demo(formId,noteId,msg){
+    var f=document.getElementById(formId); if(!f) return;
+    f.addEventListener("submit",function(e){
+      e.preventDefault();
+      var n=document.getElementById(noteId); if(n) n.textContent=msg;
+    });
+  }
+  demo("adm-form","adm-note","Noted, but this preview sends nothing. Call +91 94877 90466 or email shirdibabaacad@gmail.com to apply today.");
+  demo("contact-form","contact-note","This preview sends nothing, please email shirdibabaacad@gmail.com or call +91 94877 90466.");
+  demo("login-form","login-note","Preview only, login is not connected here. Use the academy's student portal or call the office.");
 })();
+</script>
+<script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.160.0/build/three.module.js"}}</script>
+<script type="module">
+/* Fig.01, one tasteful 3D moment: glass atom, fresnel rim, proper key/fill.
+   Lazy, DPR-capped, pauses offscreen; SVG fallback stays if anything fails. */
+const plate=document.getElementById('plate');
+async function init(){
+  try{
+    const THREE=await import('three');
+    const renderer=new THREE.WebGLRenderer({antialias:true,alpha:true});
+    renderer.setPixelRatio(Math.min(devicePixelRatio,2));
+    const scene=new THREE.Scene();
+    const camera=new THREE.PerspectiveCamera(38,1,.1,50); camera.position.set(0,.4,9.2);
+    const key=new THREE.DirectionalLight(0xfff2dd,2.6); key.position.set(4,5,6); scene.add(key);
+    const fill=new THREE.DirectionalLight(0xbcccff,.9); fill.position.set(-5,-2,4); scene.add(fill);
+    scene.add(new THREE.AmbientLight(0xf4f1ea,.55));
+    const group=new THREE.Group(); scene.add(group);
+    /* glass core with fresnel rim shader */
+    const core=new THREE.Mesh(
+      new THREE.SphereGeometry(.92,64,64),
+      new THREE.ShaderMaterial({
+        transparent:true,
+        uniforms:{uInk:{value:new THREE.Color(0x2140c8)},uRim:{value:new THREE.Color(0xb97e14)}},
+        vertexShader:`varying vec3 vN;varying vec3 vV;
+          void main(){vec4 mv=modelViewMatrix*vec4(position,1.);vN=normalMatrix*normal;vV=-mv.xyz;
+          gl_Position=projectionMatrix*mv;}`,
+        fragmentShader:`varying vec3 vN;varying vec3 vV;uniform vec3 uInk;uniform vec3 uRim;
+          void main(){float f=pow(1.-abs(dot(normalize(vN),normalize(vV))),2.6);
+          vec3 c=mix(uInk*.16,uRim,f);gl_FragColor=vec4(c,.28+f*.72);}`
+      }));
+    group.add(core);
+    const nucleus=new THREE.Mesh(new THREE.SphereGeometry(.34,40,40),
+      new THREE.MeshStandardMaterial({color:0xb97e14,roughness:.32,metalness:.25}));
+    group.add(nucleus);
+    const ringMat=new THREE.MeshStandardMaterial({color:0x171512,roughness:.45,metalness:.35});
+    const elecMat=new THREE.MeshStandardMaterial({color:0x2140c8,roughness:.25,metalness:.15,emissive:0x10206e,emissiveIntensity:.5});
+    const orbits=[];
+    [[2.55,.32,0],[2.55,.32,Math.PI/3],[2.55,.32,2*Math.PI/3]].forEach(([r,flat,rot],i)=>{
+      const pivot=new THREE.Group(); pivot.rotation.z=rot; pivot.rotation.x=.5;
+      const ring=new THREE.Mesh(new THREE.TorusGeometry(r,.016,10,180),ringMat);
+      ring.scale.y=flat; pivot.add(ring);
+      const e=new THREE.Mesh(new THREE.SphereGeometry(.13,28,28),elecMat); pivot.add(e);
+      group.add(pivot); orbits.push({e,r,flat,phase:i*2.1,speed:.55+i*.17});
+    });
+    plate.appendChild(renderer.domElement);
+    let mx=0,my=0,tx=0,ty=0,visible=true,raf=0,t0=performance.now();
+    addEventListener('pointermove',e=>{
+      tx=(e.clientX/innerWidth-.5)*.5; ty=(e.clientY/innerHeight-.5)*.35;
+    },{passive:true});
+    function size(){
+      const w=plate.clientWidth,h=plate.clientHeight;
+      renderer.setSize(w,h,false); camera.aspect=w/h; camera.updateProjectionMatrix();
+    }
+    size(); addEventListener('resize',size,{passive:true});
+    new IntersectionObserver(es=>{visible=es[0].isIntersecting;
+      if(visible&&!raf) raf=requestAnimationFrame(frame);
+    },{threshold:.05}).observe(plate);
+    let shown=false;
+    function frame(now){
+      raf=0; if(!visible) return;
+      const t=(now-t0)/1000;
+      mx+=(tx-mx)*.045; my+=(ty-my)*.045;
+      const scroll=Math.min(scrollY/900,1);
+      group.rotation.y=t*.16+mx+scroll*.9;
+      group.rotation.x=my*.7+scroll*.25;
+      nucleus.scale.setScalar(1+Math.sin(t*1.7)*.045);
+      for(const o of orbits){
+        const a=t*o.speed+o.phase;
+        o.e.position.set(Math.cos(a)*o.r,Math.sin(a)*o.r*o.flat,Math.sin(a)*.35);
+      }
+      renderer.render(scene,camera);
+      if(!shown){shown=true;renderer.domElement.classList.add('on');}
+      raf=requestAnimationFrame(frame);
+    }
+    raf=requestAnimationFrame(frame);
+  }catch(err){ /* fallback SVG remains, by design */ }
+}
+if('requestIdleCallback' in window) requestIdleCallback(init,{timeout:1800});
+else setTimeout(init,350);
 </script>
 </body>
 </html>
